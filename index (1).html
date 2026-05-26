@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dulce Flor by Kary | Custom Cakes & Sweet Treats · Lowcountry SC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --blush: #FADADD;
+  --cream: #FFF5F7;
+  --gold: #C8A15A;
+  --gold-dark: #9B7A3A;
+  --gold-light: #F5D5A0;
+  --pink-bright: #F472A0;
+  --pink-mid: #F9A8C4;
+  --pink-light: #FDE8EF;
+  --pink-section: #FEF0F5;
+  --pink-deep: #E8386E;
+  --burgundy: #2D0A1A;
+  --mauve: #F9A8C4;
+  --deep-rose: #E8386E;
+  --text-dark: #1A0A12;
+  --text-mid: #6B2045;
+  --text-light: #C07898;
+  --white: #FFFFFF;
+  --bg-section: #FFF5F8;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Montserrat',sans-serif;background:var(--white);color:var(--text-dark);overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:400}
+
+/* LANG TOGGLE */
+#lang-toggle{display:flex;gap:3px;background:rgba(255,255,255,0.9);border:1.5px solid var(--pink-mid);border-radius:30px;padding:4px 8px;box-shadow:0 2px 12px rgba(232,56,110,0.12)}
+#lang-toggle button{background:none;border:none;font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;letter-spacing:.08em;cursor:pointer;padding:4px 12px;border-radius:20px;color:var(--text-mid);transition:all .2s}
+#lang-toggle button.active{background:var(--pink-deep);color:white}
+
+/* NAV */
+nav{position:fixed;top:0;width:100%;z-index:1000;padding:16px 48px;display:flex;align-items:center;justify-content:space-between;background:rgba(255,255,255,0.98);backdrop-filter:blur(10px);border-bottom:1px solid rgba(249,168,196,0.4);transition:box-shadow .3s}
+nav.scrolled{box-shadow:0 4px 24px rgba(138,74,90,0.1)}
+.nav-logo{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:600;color:var(--pink-deep);letter-spacing:.05em;text-decoration:none}
+.nav-logo span{color:var(--gold)}
+.nav-links{display:flex;gap:32px;list-style:none}
+.nav-links a{font-size:11px;font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:var(--text-mid);text-decoration:none;transition:color .2s}
+.nav-links a:hover{color:var(--pink-deep)}
+.nav-ham{display:none;background:none;border:none;cursor:pointer;flex-direction:column;gap:5px;padding:4px}
+.nav-ham span{display:block;width:24px;height:2px;background:var(--burgundy);transition:all .3s;border-radius:2px}
+
+/* HERO */
+#hero{min-height:100vh;position:relative;overflow:hidden;display:flex;align-items:center}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,rgba(232,56,110,0.82) 0%,rgba(244,114,160,0.55) 50%,rgba(249,168,196,0.1) 100%)}
+.hero-inner{position:relative;z-index:2;padding:120px 80px 80px;max-width:760px}
+.hero-eyebrow{font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--pink-mid);display:flex;align-items:center;gap:12px;margin-bottom:22px;animation:fadeUp .8s ease both}
+.hero-eyebrow::before{content:'';width:36px;height:1px;background:var(--pink-mid)}
+.hero-title{font-size:clamp(48px,6vw,80px);line-height:1.08;color:#FFFFFF;margin-bottom:22px;animation:fadeUp .8s .15s ease both;text-shadow:0 2px 20px rgba(0,0,0,0.3)}
+.hero-title em{font-style:italic;color:#FFD6E8}
+.hero-sub{font-size:15px;font-weight:300;line-height:1.85;color:rgba(255,250,247,0.88);max-width:480px;margin-bottom:14px;animation:fadeUp .8s .25s ease both}
+.hero-loc{font-size:12px;color:rgba(255,250,247,0.65);letter-spacing:.06em;margin-bottom:14px;animation:fadeUp .8s .32s ease both}
+.hero-loc span{color:#FFD6E8}
+.hero-phone{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,3vw,42px);font-weight:600;color:#FFFFFF;text-shadow:0 2px 20px rgba(232,56,110,0.4);letter-spacing:.05em;margin-bottom:30px;animation:fadeUp .8s .38s ease both;text-decoration:none;display:block}
+.btn-group{display:flex;gap:16px;flex-wrap:wrap;animation:fadeUp .8s .48s ease both}
+.btn-primary{background:var(--pink-deep);color:white;border:none;padding:15px 34px;font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;text-decoration:none;display:inline-block;transition:background .2s,transform .15s;border-radius:2px}
+.btn-primary:hover{background:#C02055;transform:translateY(-2px)}
+.btn-outline{background:transparent;color:white;border:1.5px solid rgba(255,250,247,0.7);padding:14px 34px;font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;text-decoration:none;display:inline-block;transition:all .2s;border-radius:2px}
+.btn-outline:hover{background:white;color:var(--burgundy);transform:translateY(-2px)}
+
+/* SCROLL-DOWN HINT */
+.scroll-hint{position:absolute;bottom:36px;left:50%;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:8px;animation:fadeUp 1s 1s ease both}
+.scroll-hint span{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,250,247,0.5)}
+.scroll-arrow{width:28px;height:28px;border-radius:50%;border:1px solid rgba(255,250,247,0.35);display:flex;align-items:center;justify-content:center;animation:bounce 2s infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+
+/* DIVIDER */
+.divider{text-align:center;padding:18px 0;font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--pink-bright);letter-spacing:.3em;position:relative}
+.divider::before,.divider::after{content:'';position:absolute;top:50%;width:calc(50% - 80px);height:1px;background:linear-gradient(to right,transparent,var(--pink-mid))}
+.divider::before{left:20px}
+.divider::after{right:20px;background:linear-gradient(to left,transparent,var(--mauve))}
+
+/* SECTION BASE */
+section{padding:90px 60px}
+.section-eyebrow{text-align:center;font-size:11px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:var(--pink-deep);margin-bottom:12px}
+.section-title{text-align:center;font-size:clamp(38px,4.5vw,60px);color:var(--text-dark);margin-bottom:18px;line-height:1.1}
+.section-lead{text-align:center;font-size:14px;color:var(--text-mid);max-width:580px;margin:0 auto 52px;line-height:1.9}
+.floral{text-align:center;color:var(--pink-bright);font-family:'Cormorant Garamond',serif;font-size:22px;letter-spacing:.4em;opacity:.55;margin-bottom:8px}
+
+/* ABOUT */
+#about{background:var(--pink-section);padding:0}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:stretch;max-width:100%}
+.about-imgs{position:relative;min-height:600px}
+.about-img-tall{border-radius:0;overflow:hidden;box-shadow:none;width:100%;height:100%;min-height:600px;position:relative}
+.about-img-tall img{width:100%;height:100%;object-fit:cover;object-position:center 20%;display:block;transition:transform .8s;position:absolute;inset:0}
+.about-img-tall::after{content:'';position:absolute;inset:0;background:linear-gradient(to right,transparent 60%,var(--pink-section) 100%)}
+.about-img-tall:hover img{transform:scale(1.03)}
+.about-img-sq{display:none}
+.badge-circle{position:absolute;bottom:30px;right:-20px;width:120px;height:120px;background:linear-gradient(135deg,var(--pink-deep),var(--pink-bright));border-radius:50%;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;box-shadow:0 12px 40px rgba(232,56,110,0.4);z-index:3}
+.badge-circle p{font-family:'Cormorant Garamond',serif;font-size:12px;color:white;line-height:1.4;font-style:italic}
+.about-content{padding:80px 64px 80px 40px!important}
+.about-content h2{font-size:clamp(34px,3.5vw,52px);color:var(--text-dark);margin-bottom:22px;line-height:1.15}
+.about-content p{font-size:14px;color:var(--text-mid);line-height:1.9;margin-bottom:18px}
+.about-tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.about-tag{background:white;border:1.5px solid var(--pink-mid);color:var(--pink-deep);padding:6px 16px;border-radius:20px;font-size:11px;font-weight:500;letter-spacing:.06em}
+.cottage-note{margin-top:26px;padding:14px 18px;border-left:3px solid var(--pink-bright);background:rgba(244,114,160,0.06);font-size:12px;color:var(--text-light);line-height:1.7;font-style:italic;border-radius:0 6px 6px 0}
+
+/* SERVICES */
+#services{background:#FFFFFF}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:1100px;margin:0 auto}
+.service-card{background:white;padding:0 0 28px 0;text-align:center;border-radius:16px;border:none;transition:transform .3s,box-shadow .3s;position:relative;overflow:hidden;box-shadow:0 4px 20px rgba(232,56,110,0.07)}
+.service-card::after{content:'';position:absolute;bottom:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--pink-mid),var(--pink-deep),var(--pink-mid));transform:scaleX(0);transition:transform .3s}
+.service-card:hover{transform:translateY(-8px);box-shadow:0 24px 60px rgba(232,56,110,0.18)}
+.service-card:hover::after{transform:scaleX(1)}
+.service-img{width:100%;height:200px;object-fit:cover;border-radius:16px 16px 0 0;margin-bottom:20px;display:block}
+.service-card h3{font-size:24px;color:var(--text-dark);margin-bottom:10px;padding:0 20px}
+.service-card p{font-size:13px;color:var(--text-mid);line-height:1.8;padding:0 20px}
+
+/* GALLERY */
+#gallery{background:#fff}
+.gallery-masonry{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;max-width:1200px;margin:0 auto}
+.g-item{overflow:hidden;border-radius:12px;position:relative;cursor:pointer;box-shadow:0 8px 30px rgba(232,56,110,0.12)}
+.g-item img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.g-item:hover img{transform:scale(1.06)}
+.g-item.tall{grid-row:span 2}
+.g-item.wide{grid-column:span 2}
+.g-overlay{position:absolute;inset:0;background:linear-gradient(to top,rgba(232,56,110,0.8) 0%,transparent 60%);opacity:0;transition:opacity .3s;display:flex;align-items:flex-end;padding:20px}
+.g-item:hover .g-overlay{opacity:1}
+.g-label{font-family:'Cormorant Garamond',serif;font-size:18px;font-style:italic;color:white;letter-spacing:.04em}
+.g-caption{position:absolute;bottom:0;left:0;right:0;padding:14px 16px;background:linear-gradient(to top,rgba(232,56,110,0.55),transparent)}
+.g-tag{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#FFD6E8}
+
+/* REVIEWS */
+#reviews{background:linear-gradient(160deg,#F472A0 0%,#E8386E 100%);padding:90px 60px}
+#reviews .section-eyebrow{color:#FFE8F2}
+#reviews .section-title{color:#FFFFFF}
+#reviews .section-lead{color:rgba(255,255,255,0.8)}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;max-width:1100px;margin:0 auto}
+.review-card{background:rgba(255,255,255,0.2);border:1px solid rgba(255,255,255,0.35);border-radius:16px;padding:32px 28px;transition:transform .25s,background .25s;backdrop-filter:blur(10px)}
+.review-card:hover{background:rgba(255,250,247,0.1);transform:translateY(-4px)}
+.stars{color:#FFE566;font-size:18px;letter-spacing:2px;margin-bottom:16px}
+.review-text{font-size:14px;color:rgba(255,255,255,0.92);line-height:1.85;font-style:italic;margin-bottom:20px}
+.review-text::before{content:'\201C';font-family:'Cormorant Garamond',serif;font-size:42px;color:rgba(255,255,255,0.6);opacity:1;line-height:.1;display:block;margin-bottom:10px}
+.reviewer{display:flex;align-items:center;gap:12px}
+.reviewer-avatar{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,0.3);display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:16px;color:white;font-weight:500;flex-shrink:0}
+.reviewer-name{font-size:13px;font-weight:600;color:#FFE8F2;letter-spacing:.04em}
+.reviewer-sub{font-size:11px;color:rgba(255,255,255,0.6);margin-top:2px}
+
+/* NOTICE */
+#notice{background:linear-gradient(135deg,#1A0A12 0%,#2D0A1A 100%);padding:60px;text-align:center}
+#notice h3{font-size:28px;margin-bottom:14px;color:var(--pink-mid)}
+.notice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;max-width:900px;margin:28px auto 0}
+.n-item{border-top:1px solid rgba(221,183,183,0.25);padding-top:22px}
+.n-icon{font-size:26px;margin-bottom:10px}
+.n-item p{font-size:13px;line-height:1.75;color:rgba(255,250,247,0.75)}
+.n-item strong{color:var(--pink-mid)}
+
+/* FORM */
+#order{background:var(--white)}
+.form-wrap{max-width:800px;margin:0 auto;background:var(--pink-section);border:1px solid rgba(221,183,183,0.5);border-radius:8px;padding:60px;box-shadow:0 20px 60px rgba(138,74,90,0.08)}
+.f-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.f-group{display:flex;flex-direction:column;gap:7px}
+.f-group.full{grid-column:span 2}
+.f-group label{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--text-mid)}
+.f-group input,.f-group select,.f-group textarea{background:white;border:1.5px solid rgba(221,183,183,0.6);padding:13px 15px;font-family:'Montserrat',sans-serif;font-size:13px;color:var(--text-dark);border-radius:3px;outline:none;transition:border-color .2s;-webkit-appearance:none;appearance:none}
+.f-group input:focus,.f-group select:focus,.f-group textarea:focus{border-color:var(--pink-bright)}
+.f-group textarea{min-height:115px;resize:vertical}
+.f-submit{text-align:center;margin-top:28px}
+.f-submit button{background:var(--pink-deep);color:white;border:none;padding:18px 60px;font-family:'Montserrat',sans-serif;font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;border-radius:2px;transition:background .2s,transform .15s;width:100%;max-width:360px}
+.f-submit button:hover{background:#C02055;transform:translateY(-1px)}
+.form-success{display:none;text-align:center;padding:40px 20px}
+.form-success h3{font-size:30px;color:var(--burgundy);margin-bottom:14px}
+.form-success p{font-size:14px;color:var(--text-mid);line-height:1.85}
+.success-icon{width:72px;height:72px;background:linear-gradient(135deg,var(--pink-mid),var(--pink-deep));border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 22px;font-size:28px;font-family:'Cormorant Garamond',serif;color:white}
+
+/* FOOTER */
+footer{background:linear-gradient(160deg,#1A0510 0%,#2D0A1A 100%);padding:64px 60px 28px}
+.footer-inner{display:grid;grid-template-columns:2fr 1fr 1fr;gap:60px;margin-bottom:50px;max-width:1100px;margin-left:auto;margin-right:auto}
+.footer-logo{font-family:'Cormorant Garamond',serif;font-size:26px;color:var(--pink-mid);margin-bottom:14px;display:block;font-weight:500}
+.footer-tagline{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--pink-mid);margin-bottom:18px}
+.footer-desc{font-size:13px;line-height:1.85;color:rgba(255,250,247,0.55);max-width:300px}
+.footer-h{font-family:'Cormorant Garamond',serif;font-size:20px;color:var(--pink-mid);margin-bottom:18px}
+.footer-ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.footer-ul li{font-size:13px;color:rgba(255,250,247,0.55);line-height:1.5}
+.socials{display:flex;gap:14px;margin-top:22px}
+.socials a{width:38px;height:38px;border-radius:50%;border:1px solid rgba(249,168,196,0.3);display:flex;align-items:center;justify-content:center;color:var(--pink-mid);text-decoration:none;font-size:14px;transition:all .2s}
+.socials a:hover{background:var(--pink-deep);border-color:var(--pink-deep);color:white}
+.footer-bottom{border-top:1px solid rgba(255,250,247,0.1);padding-top:22px;display:flex;justify-content:space-between;align-items:center;font-size:11px;color:rgba(255,250,247,0.3);max-width:1100px;margin:0 auto}
+
+/* ANIMATIONS */
+.reveal{opacity:0;transform:translateY(28px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+
+/* BRAND UPGRADES */
+.hero-phone{font-size:clamp(22px,2.8vw,36px)!important;letter-spacing:.045em!important;margin-bottom:28px!important}
+.hero-mini-trust{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 28px;animation:fadeUp .8s .42s ease both}
+.hero-pill{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);color:rgba(255,255,255,.92);padding:8px 13px;border-radius:30px;font-size:10px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(8px)}
+.trust-strip{background:var(--pink-deep);padding:28px 60px;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.trust-item{text-align:center;padding:0 32px;border-right:1px solid rgba(255,255,255,.25)}
+.trust-item:last-child{border-right:none}
+.trust-number{font-family:'Cormorant Garamond',serif;font-size:42px;color:white;font-weight:600;line-height:1}
+.trust-label{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.8);margin-top:4px}
+.process-card{max-width:900px;margin:0 auto 44px;display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.process-step{background:white;border:1px solid rgba(249,168,196,.55);border-radius:12px;padding:22px;text-align:center;box-shadow:0 12px 35px rgba(138,74,90,.06)}
+.process-step span{display:inline-flex;width:34px;height:34px;align-items:center;justify-content:center;border-radius:50%;background:var(--pink-deep);color:#fff;font-family:'Cormorant Garamond',serif;font-size:20px;margin-bottom:12px}
+.process-step h4{font-size:20px;color:var(--text-dark);margin-bottom:7px}
+.process-step p{font-size:12px;color:var(--text-mid);line-height:1.65}
+
+/* LIGHTBOX */
+#lightbox{display:none;position:fixed;inset:0;z-index:9999;background:rgba(15,5,10,0.92);backdrop-filter:blur(8px);align-items:center;justify-content:center;padding:20px;cursor:zoom-out}
+#lightbox img{max-width:92vw;max-height:88vh;object-fit:contain;border-radius:8px;box-shadow:0 30px 80px rgba(0,0,0,0.5);animation:lbIn .25s ease}
+#lb-close{position:fixed;top:20px;right:24px;width:44px;height:44px;border-radius:50%;background:rgba(255,255,255,0.12);border:1.5px solid rgba(255,255,255,0.25);color:white;font-size:20px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s;z-index:10000;line-height:1}
+#lb-close:hover{background:var(--pink-deep)}
+#lb-prev,#lb-next{position:fixed;top:50%;transform:translateY(-50%);width:48px;height:48px;border-radius:50%;background:rgba(255,255,255,0.1);border:1.5px solid rgba(255,255,255,0.2);color:white;font-size:22px;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s;z-index:10000}
+#lb-prev{left:16px}#lb-next{right:16px}
+#lb-prev:hover,#lb-next:hover{background:var(--pink-deep)}
+#lb-counter{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);color:rgba(255,255,255,0.5);font-size:12px;letter-spacing:.14em;font-family:'Montserrat',sans-serif}
+@keyframes lbIn{from{opacity:0;transform:scale(.94)}to{opacity:1;transform:scale(1)}}
+.g-item{cursor:zoom-in}
+.g-item img{transition:transform .5s}
+.g-item:hover img{transform:scale(1.06)}
+
+/* SYLVIA CHATBOT */
+#sylvia-btn{position:fixed;bottom:28px;right:28px;z-index:998;background:linear-gradient(135deg,var(--pink-deep),#F472A0);color:white;border:none;border-radius:50px;padding:14px 22px;font-family:'Montserrat',sans-serif;font-size:13px;font-weight:700;letter-spacing:.05em;cursor:pointer;box-shadow:0 8px 32px rgba(232,56,110,.4);display:flex;align-items:center;gap:10px;animation:floatPulse 2.5s ease-in-out infinite;transition:transform .2s,box-shadow .2s}
+#sylvia-btn:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 16px 48px rgba(232,56,110,.5);animation:none}
+.sylvia-avatar-sm{width:32px;height:32px;border-radius:50%;background:rgba(255,255,255,0.25);display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+#sylvia-chat{display:none;position:fixed;bottom:90px;right:28px;width:360px;max-height:520px;z-index:998;background:white;border-radius:20px;box-shadow:0 20px 60px rgba(232,56,110,.2),0 4px 20px rgba(0,0,0,.08);overflow:hidden;flex-direction:column}
+.sylvia-header{background:linear-gradient(135deg,var(--pink-deep),#F472A0);padding:16px 18px;display:flex;align-items:center;gap:12px;flex-shrink:0}
+.sylvia-avatar{width:42px;height:42px;border-radius:50%;background:rgba(255,255,255,0.25);border:2px solid rgba(255,255,255,0.5);display:flex;align-items:center;justify-content:center;font-size:20px;flex-shrink:0}
+.sylvia-info{flex:1}
+.sylvia-name{font-family:'Cormorant Garamond',serif;font-size:18px;color:white;font-weight:600;line-height:1.1}
+.sylvia-role{font-size:10px;color:rgba(255,255,255,0.8);letter-spacing:.08em;text-transform:uppercase;margin-top:2px}
+.sylvia-status{display:flex;align-items:center;gap:5px;margin-top:3px}
+.sylvia-dot{width:7px;height:7px;border-radius:50%;background:#4ade80;animation:pulse-dot 2s infinite}
+@keyframes pulse-dot{0%,100%{opacity:1}50%{opacity:.5}}
+.sylvia-status-txt{font-size:10px;color:rgba(255,255,255,0.75)}
+#sylvia-close-btn{background:rgba(255,255,255,.15);border:none;color:white;width:28px;height:28px;border-radius:50%;cursor:pointer;font-size:16px;display:flex;align-items:center;justify-content:center}
+#sylvia-close-btn:hover{background:rgba(255,255,255,.3)}
+#sylvia-messages{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;background:#FFF5F8}
+.msg{max-width:82%;padding:10px 14px;border-radius:16px;font-size:13px;line-height:1.55;animation:fadeUp .2s ease}
+.msg.bot{background:white;color:var(--text-dark);border-radius:4px 16px 16px 16px;align-self:flex-start;box-shadow:0 2px 8px rgba(232,56,110,.08)}
+.msg.user{background:linear-gradient(135deg,var(--pink-deep),#F472A0);color:white;border-radius:16px 4px 16px 16px;align-self:flex-end}
+.quick-replies{display:flex;flex-wrap:wrap;gap:6px;padding:0 16px 12px;background:#FFF5F8}
+.qr-btn{background:white;border:1.5px solid var(--pink-mid);color:var(--pink-deep);padding:6px 12px;border-radius:20px;font-size:11px;font-weight:600;cursor:pointer;font-family:'Montserrat',sans-serif;transition:all .2s;white-space:nowrap}
+.qr-btn:hover{background:var(--pink-deep);color:white;border-color:var(--pink-deep)}
+.sylvia-input-row{display:flex;gap:8px;padding:12px 14px;border-top:1px solid rgba(249,168,196,.3);background:white;flex-shrink:0}
+#sylvia-input{flex:1;border:1.5px solid rgba(249,168,196,.5);border-radius:20px;padding:9px 14px;font-family:'Montserrat',sans-serif;font-size:13px;outline:none;color:var(--text-dark);transition:border-color .2s}
+#sylvia-input:focus{border-color:var(--pink-bright)}
+#sylvia-send{background:var(--pink-deep);color:white;border:none;border-radius:50%;width:36px;height:36px;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .2s}
+#sylvia-send:hover{background:#C02055}
+.typing{display:flex;gap:4px;align-items:center;padding:10px 14px}
+.typing span{width:7px;height:7px;border-radius:50%;background:var(--pink-mid);animation:typingDot 1.2s infinite}
+.typing span:nth-child(2){animation-delay:.2s}
+.typing span:nth-child(3){animation-delay:.4s}
+@keyframes typingDot{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-6px);opacity:1}}
+@keyframes floatPulse{0%,100%{box-shadow:0 8px 32px rgba(232,56,110,.4)}50%{box-shadow:0 8px 48px rgba(232,56,110,.7),0 0 0 8px rgba(232,56,110,.12)}}
+
+/* ========== MOBILE STYLES ========== */
+@media(max-width:768px){
+
+  /* NAV - hamburger */
+  nav{padding:14px 20px!important}
+  .nav-links{
+    display:none;
+    flex-direction:column;
+    position:fixed;
+    top:57px;
+    left:0;
+    right:0;
+    background:rgba(255,255,255,0.99);
+    border-bottom:2px solid var(--pink-mid);
+    padding:24px 28px;
+    gap:20px;
+    z-index:999;
+    box-shadow:0 10px 30px rgba(138,74,90,0.15);
+  }
+  .nav-links.open{display:flex!important}
+  .nav-links a{font-size:14px!important;padding:8px 0;border-bottom:1px solid rgba(249,168,196,0.3)}
+  .nav-ham{display:flex!important}
+  .nav-logo{font-size:20px!important}
+  #lang-toggle{padding:3px 5px}
+  #lang-toggle button{padding:3px 8px;font-size:10px}
+
+  /* HERO */
+  #hero{min-height:90vh}
+  .hero-inner{padding:90px 24px 60px!important}
+  .hero-title{font-size:clamp(36px,9vw,52px)!important}
+  .hero-sub{font-size:14px}
+  .hero-phone{font-size:28px!important}
+  .btn-group{flex-direction:column;gap:12px}
+  .btn-primary,.btn-outline{text-align:center;padding:16px 24px!important;font-size:12px}
+  .hero-mini-trust{gap:6px}
+  .hero-pill{font-size:9px;padding:6px 10px}
+
+  /* TRUST STRIP */
+  .trust-strip{grid-template-columns:repeat(2,1fr)!important;padding:20px 16px!important}
+  .trust-item{padding:14px 8px!important;border-right:none!important;border-bottom:1px solid rgba(255,255,255,.18)}
+  .trust-item:nth-child(3),.trust-item:nth-child(4){border-bottom:none}
+  .trust-number{font-size:32px!important}
+
+  /* SECTIONS */
+  section{padding:56px 20px!important}
+
+  /* ABOUT */
+  .about-grid{grid-template-columns:1fr!important}
+  .about-imgs{min-height:320px!important}
+  .about-img-tall{min-height:320px!important}
+  .about-img-tall::after{background:linear-gradient(to bottom,transparent 60%,var(--pink-section) 100%)!important}
+  .about-content{padding:32px 20px!important}
+  .badge-circle{right:10px;bottom:10px;width:90px;height:90px}
+
+  /* SERVICES */
+  .services-grid{grid-template-columns:1fr!important;gap:20px}
+
+  /* GALLERY */
+  .gallery-masonry{grid-template-columns:1fr 1fr!important;gap:10px}
+  .g-item.tall{grid-row:span 1!important}
+  .g-item.wide{grid-column:span 2!important}
+
+  /* REVIEWS */
+  .reviews-grid{grid-template-columns:1fr!important;gap:16px}
+  #reviews{padding:56px 20px!important}
+
+  /* NOTICE */
+  .notice-grid{grid-template-columns:1fr!important;gap:24px}
+  #notice{padding:48px 20px!important}
+
+  /* FORM */
+  .form-wrap{padding:24px 16px!important}
+  .f-grid{grid-template-columns:1fr!important}
+  .f-group.full{grid-column:span 1!important}
+
+  /* PROCESS */
+  .process-card{grid-template-columns:1fr!important;gap:12px}
+
+  /* CTA BAND */
+  .cta-band-inner{padding:56px 20px!important}
+
+  /* FOOTER */
+  footer{padding:48px 20px 24px!important}
+  .footer-inner{grid-template-columns:1fr!important;gap:28px!important}
+  .footer-bottom{flex-direction:column!important;gap:10px;text-align:center}
+
+  /* SYLVIA */
+  #sylvia-chat{left:10px!important;right:10px!important;width:auto!important;bottom:78px!important}
+  #sylvia-btn{right:16px!important;bottom:18px!important;padding:12px 16px!important;font-size:12px!important}
+}
+</style>
+</head><body>
+<!-- NAV -->
+<nav id="navbar">
+  <a class="nav-logo" href="#hero">DULCE <span>FLOR</span></a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#about" data-en="About" data-es="Nosotros">About</a></li>
+    <li><a href="#services" data-en="Services" data-es="Servicios">Services</a></li>
+    <li><a href="#gallery" data-en="Gallery" data-es="Galería">Gallery</a></li>
+    <li><a href="#reviews" data-en="Reviews" data-es="Reseñas">Reviews</a></li>
+    <li><a href="#order" data-en="Order Inquiry" data-es="Hacer Pedido">Order Inquiry</a></li>
+  </ul>
+  <div style="display:flex;align-items:center;gap:12px;">
+    <div id="lang-toggle">
+      <button class="active" onclick="setLang('en')" id="btn-en">EN</button>
+      <button onclick="setLang('es')" id="btn-es">ES</button>
+    </div>
+    <button class="nav-ham" id="navHam" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1612203985729-70726954388c?w=1800&q=80&fit=crop&crop=center" alt="Luxury custom cake" loading="eager" onerror="this.parentElement.style.background='linear-gradient(135deg,#E8386E 0%,#F472A0 100%)'">
+  </div>
+  <div class="hero-inner">
+    <div class="hero-eyebrow" data-en="✦ Bluffton · Hilton Head · Lowcountry SC" data-es="✦ Bluffton · Hilton Head · Lowcountry SC">✦ Bluffton · Hilton Head · Lowcountry SC</div>
+    <h1 class="hero-title" data-en="Custom Cakes & Desserts<br><em>Made From Home</em>" data-es="Pasteles y Postres<br><em>Hechos en Casa</em>">Custom Cakes & Desserts<br><em>Made From Home</em></h1>
+    <p class="hero-sub" data-en="Custom cakes, cake pops, and sweet treats for birthdays, graduations, weddings, and special moments — made from scratch in the Lowcountry." data-es="Pasteles personalizados, cake pops y postres para cumpleaños, graduaciones, bodas y momentos especiales — hechos desde cero en el Lowcountry.">Custom cakes, cake pops, and sweet treats for birthdays, graduations, weddings, and special moments — made from scratch in the Lowcountry.</p>
+    <p class="hero-loc" data-en="Serving <span>Bluffton · Hardeeville · Hilton Head Island · Okatie</span> & surrounding Lowcountry areas" data-es="Servimos en <span>Bluffton · Hardeeville · Hilton Head Island · Okatie</span> y áreas cercanas">Serving <span>Bluffton · Hardeeville · Hilton Head Island · Okatie</span> & surrounding Lowcountry areas</p>
+    <div class="hero-mini-trust">
+      <span class="hero-pill" data-en="Pickup Available" data-es="Pickup Disponible">Pickup Available</span>
+      <span class="hero-pill" data-en="Delivery Upon Request" data-es="Delivery Disponible">Delivery Upon Request</span>
+      <span class="hero-pill" data-en="SC Cottage Food" data-es="Ley Cottage SC">SC Cottage Food</span>
+    </div>
+    <div style="margin-bottom:32px;animation:fadeUp .8s .38s ease both">
+      <a href="tel:5617275132" class="hero-phone" style="display:block;text-decoration:none;">561 · 727 · 5132</a>
+    </div>
+    <div class="btn-group">
+      <a href="#order" class="btn-primary" data-en="Request an Order" data-es="Solicitar Pedido">Request an Order</a>
+      <a href="#gallery" class="btn-outline" data-en="View Creations" data-es="Ver Creaciones">View Creations</a>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <span>Scroll</span>
+    <div class="scroll-arrow"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="rgba(255,250,247,0.6)" stroke-width="1.5" stroke-linecap="round"/></svg></div>
+  </div>
+</section>
+
+<div class="divider">✦ ✿ ✦</div>
+
+<!-- TRUST BAR -->
+<div class="trust-strip">
+  <div class="trust-item"><div class="trust-number">100%</div><div class="trust-label" data-en="Handcrafted" data-es="Artesanal">Handcrafted</div></div>
+  <div class="trust-item"><div class="trust-number">5★</div><div class="trust-label" data-en="Customer Loved" data-es="Amado por Clientes">Customer Loved</div></div>
+  <div class="trust-item"><div class="trust-number">SC</div><div class="trust-label" data-en="Cottage Food" data-es="Ley Cottage">Cottage Food</div></div>
+  <div class="trust-item"><div class="trust-number">✦</div><div class="trust-label" data-en="Made With Love" data-es="Hecho Con Amor">Made With Love</div></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-imgs reveal">
+      <div class="about-img-tall">
+        <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149f32069d64aa5d33a2a2.jpeg" alt="Chef Kary — Dulce Flor by Kary" style="object-position:center top">
+      </div>
+      <div class="badge-circle"><p>Made Sweet<br>With Love ♥</p></div>
+    </div>
+    <div class="about-content reveal">
+      <div class="floral">✿ ✦ ✿</div>
+      <h2 data-en="Meet Chef Kary —<br><em>The Heart Behind Every Slice</em>" data-es="Conoce a Chef Kary —<br><em>El Corazón Detrás de Cada Rebanada</em>">Meet Chef Kary —<br><em>The Heart Behind Every Slice</em></h2>
+      <p data-en="Dulce Flor by Kary is a boutique home-based bakery proudly serving the South Carolina Lowcountry. Every dessert is handcrafted from scratch — infused with creativity, passion, and meticulous attention to detail." data-es="Dulce Flor by Kary es una pastelería artesanal boutique que sirve al Lowcountry de Carolina del Sur. Cada postre se elabora desde cero con creatividad, pasión y atención al detalle.">Dulce Flor by Kary is a boutique home-based bakery proudly serving the South Carolina Lowcountry. Every dessert is handcrafted from scratch — infused with creativity, passion, and meticulous attention to detail.</p>
+      <p data-en="We have no physical storefront — each order is custom-made and designed around your vision. From the first inquiry to the final presentation, you receive personalized, one-on-one service that makes your celebration truly unforgettable." data-es="No tenemos tienda física — cada pedido se hace a medida según tu visión. Desde la primera consulta hasta la presentación final, recibirás un servicio personalizado que hará tu celebración inolvidable.">We have no physical storefront — each order is custom-made and designed around your vision. From the first inquiry to the final presentation, you receive personalized, one-on-one service that makes your celebration truly unforgettable.</p>
+      <div class="about-tags">
+        <span class="about-tag" data-en="Custom Cakes" data-es="Pasteles Personalizados">Custom Cakes</span>
+        <span class="about-tag" data-en="Cake Pops" data-es="Cake Pops">Cake Pops</span>
+        <span class="about-tag" data-en="Dessert Tables" data-es="Mesas de Postres">Dessert Tables</span>
+        <span class="about-tag" data-en="Graduations" data-es="Graduaciones">Graduations</span>
+        <span class="about-tag" data-en="Birthdays" data-es="Cumpleaños">Birthdays</span>
+        <span class="about-tag" data-en="Handcrafted" data-es="Artesanal">Handcrafted</span>
+      </div>
+      <div class="cottage-note" data-en="Operating under South Carolina Cottage Food Law. All products are home-prepared and not inspected by SCDA." data-es="Operamos bajo la Ley de Alimentos Cottage de Carolina del Sur. Todos los productos se preparan en casa y no son inspeccionados por SCDA.">Operating under South Carolina Cottage Food Law. All products are home-prepared and not inspected by SCDA.</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider">✦ ✿ ✦</div>
+
+<!-- SERVICES -->
+<section id="services">
+  <p class="section-eyebrow" data-en="What We Create" data-es="Lo Que Creamos">What We Create</p>
+  <h2 class="section-title" data-en="Our Sweet Specialties" data-es="Nuestras Especialidades">Our Sweet Specialties</h2>
+  <p class="section-lead" data-en="Every creation is uniquely yours — designed to reflect your style and bring your sweetest vision to life." data-es="Cada creación es única — diseñada para reflejar tu estilo y hacer realidad tu visión más dulce.">Every creation is uniquely yours — designed to reflect your style and bring your sweetest vision to life.</p>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a14a5267c135509c888426d.jpeg" alt="Custom cakes" onerror="this.style.display='none'">
+      <h3 data-en="Custom Cakes" data-es="Pasteles Personalizados">Custom Cakes</h3>
+      <p data-en="Floral tiers, elegant designs, and themed masterpieces crafted around your vision for every milestone." data-es="Niveles florales, diseños elegantes y creaciones temáticas elaboradas en torno a tu visión.">Floral tiers, elegant designs, and themed masterpieces crafted around your vision for every milestone.</p>
+    </div>
+    <div class="service-card reveal">
+      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149f19069d64aa5d33a0f5.jpeg" alt="Cake pops" onerror="this.style.display='none'">
+      <h3 data-en="Cake Pops" data-es="Cake Pops">Cake Pops</h3>
+      <p data-en="Beautifully decorated bite-sized treats — perfect for events, gifts, favor bags, and dessert tables of any theme." data-es="Dulces en miniatura bellamente decorados — perfectos para eventos, regalos y mesas de postres.">Beautifully decorated bite-sized treats — perfect for events, gifts, favor bags, and dessert tables of any theme.</p>
+    </div>
+    <div class="service-card reveal">
+      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e88e05851175c80c204.png" alt="Dessert table" onerror="this.style.display='none'">
+      <h3 data-en="Dessert Tables" data-es="Mesas de Postres">Dessert Tables</h3>
+      <p data-en="Coordinated sweet spreads that transform your event into a stunning visual and culinary experience." data-es="Mesas coordinadas que transforman tu evento en una experiencia visual y culinaria impresionante.">Coordinated sweet spreads that transform your event into a stunning visual and culinary experience.</p>
+    </div>
+    <div class="service-card reveal">
+      <img class="service-img" style="object-position:center top;" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149ea6e05851175c80c3fb.png" alt="Graduation cake" onerror="this.style.display='none'">
+      <h3 data-en="Graduation Desserts" data-es="Postres de Graduación">Graduation Desserts</h3>
+      <p data-en="Celebrate the big milestone in sweet style — custom designs that honor every graduate's achievement." data-es="Celebra el gran logro con elegancia — diseños personalizados que honran el logro de cada graduado.">Celebrate the big milestone in sweet style — custom designs that honor every graduate's achievement.</p>
+    </div>
+    <div class="service-card reveal">
+      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6ba0bd00c015f50b9d.png" alt="Birthday cake" onerror="this.style.display='none'">
+      <h3 data-en="Birthday Desserts" data-es="Postres de Cumpleaños">Birthday Desserts</h3>
+      <p data-en="From elegant adult soirées to whimsical children's parties — unforgettable sweet centerpieces for every age." data-es="Desde elegantes fiestas de adultos hasta cumpleaños infantiles — dulces inolvidables para cada edad.">From elegant adult soirées to whimsical children's parties — unforgettable sweet centerpieces for every age.</p>
+    </div>
+    <div class="service-card reveal">
+      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b6cc0eead5cdd2030.png" alt="Elegant sweets" onerror="this.style.display='none'">
+      <h3 data-en="Elegant Sweets" data-es="Dulces Elegantes">Elegant Sweets</h3>
+      <p data-en="Artisan confections, floral-inspired treats, and bespoke sweets for weddings, baby showers & special events." data-es="Confitería artesanal, dulces florales y golosinas a medida para bodas, baby showers y eventos especiales.">Artisan confections, floral-inspired treats, and bespoke sweets for weddings, baby showers & special events.</p>
+    </div>
+  </div>
+</section>
+
+<div class="divider">✦ ✿ ✦</div>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <p class="section-eyebrow" data-en="Our Creations" data-es="Nuestras Creaciones">Our Creations</p>
+  <h2 class="section-title" data-en="A Glimpse of <em>Sweet Artistry</em>" data-es="Un Vistazo de <em>Arte Dulce</em>">A Glimpse of <em>Sweet Artistry</em></h2>
+  <p class="section-lead" data-en="Each piece is one-of-a-kind, handcrafted with the same passion and precision as if it were made for our own family." data-es="Cada pieza es única, elaborada con la misma pasión y precisión como si fuera para nuestra propia familia.">Each piece is one-of-a-kind, handcrafted with the same passion and precision as if it were made for our own family.</p>
+  <div class="gallery-masonry">
+    <div class="g-item tall" style="min-height:460px" onclick="lbOpen(0)">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b069d64aa5d339269.png" alt="Custom cake" style="height:100%;object-position:center top">
+    </div>
+    <div class="g-item" style="height:220px" onclick="lbOpen(1)">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b3c3aed7c63c227e0.png" alt="Sweet treats" style="height:100%">
+    </div>
+    <div class="g-item" style="height:220px" onclick="lbOpen(2)">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6d069d64aa5d3392a1.png" alt="Custom cake" style="height:100%">
+    </div>
+    <div class="g-item" style="height:220px" onclick="lbOpen(3)">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6d1f1059c428fb76c3.png" alt="Custom cake" style="height:100%;object-position:center top">
+    </div>
+    <div class="g-item" style="height:220px" onclick="lbOpen(4)">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b7e7c5a2f715a9e14.png" alt="Custom cake" style="height:100%">
+    </div>
+    <div class="g-item wide" style="height:260px" onclick="lbOpen(5)">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e91e05851175c80c2c8.png" alt="Custom cake" style="height:100%;object-position:center 30%">
+    </div>
+    <div class="g-item" style="height:260px" onclick="lbOpen(6)">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b3c3aed7c63c227e1.png" alt="Custom cake" style="height:100%;object-position:center top">
+    </div>
+  </div>
+  <p style="text-align:center;margin-top:30px;font-size:13px;color:var(--text-light)" data-en="📸 Follow us on Instagram <strong style='color:var(--pink-deep)'>@dulce_flor_2024</strong> for our latest creations!" data-es="📸 Síguenos en Instagram <strong style='color:var(--pink-deep)'>@dulce_flor_2024</strong> para nuestras últimas creaciones!">📸 Follow us on Instagram <strong style="color:var(--pink-deep)">@dulce_flor_2024</strong> for our latest creations!</p>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <p class="section-eyebrow" data-en="Customer Love" data-es="Amor de Clientes">Customer Love</p>
+  <h2 class="section-title" data-en="What Our Customers Say" data-es="Lo Que Dicen Nuestros Clientes">What Our Customers Say</h2>
+  <p class="section-lead" data-en="Every order is made with love, and every smile makes it worth it." data-es="Cada pedido se hace con amor, y cada sonrisa lo vale.">Every order is made with love, and every smile makes it worth it.</p>
+  <div class="reviews-grid">
+    <div class="review-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="review-text" data-en="Kary made the most stunning cake for my daughter's quinceañera. Everyone kept asking who made it! The floral details were absolutely breathtaking and it tasted even better than it looked. 10/10 would order again!" data-es="Kary hizo el pastel más impresionante para la quinceañera de mi hija. ¡Todos preguntaban quién lo hizo! Los detalles florales eran absolutamente preciosos y sabía aún mejor de lo que se veía.">Kary made the most stunning cake for my daughter's quinceañera. Everyone kept asking who made it! The floral details were absolutely breathtaking and it tasted even better than it looked. 10/10 would order again!</p>
+      <div class="reviewer"><div class="reviewer-avatar">M</div><div><p class="reviewer-name">María L.</p><p class="reviewer-sub" data-en="Bluffton, SC · Quinceañera Cake" data-es="Bluffton, SC · Pastel de Quinceañera">Bluffton, SC · Quinceañera Cake</p></div></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="review-text" data-en="I ordered cake pops for my son's graduation party and they were absolutely perfect! Pink and gold, beautifully packaged, and so delicious. Kary was so responsive and easy to work with. Highly recommend!" data-es="Pedí cake pops para la fiesta de graduación de mi hijo y quedaron perfectos. Rosa y dorado, hermosamente empaquetados y deliciosos. ¡Muy recomendados!">I ordered cake pops for my son's graduation party and they were absolutely perfect! Pink and gold, beautifully packaged, and so delicious. Kary was so responsive and easy to work with. Highly recommend!</p>
+      <div class="reviewer"><div class="reviewer-avatar">J</div><div><p class="reviewer-name">Jessica T.</p><p class="reviewer-sub" data-en="Hilton Head Island · Graduation Cake Pops" data-es="Hilton Head Island · Cake Pops de Graduación">Hilton Head Island · Graduation Cake Pops</p></div></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="review-text" data-en="Dulce Flor by Kary created the most gorgeous dessert table for my baby shower. She captured my vision perfectly — every single guest complimented how beautiful and delicious everything was. Thank you Kary!" data-es="Dulce Flor by Kary creó la mesa de postres más hermosa para mi baby shower. Captó mi visión perfectamente. ¡Cada invitado elogió lo hermoso y delicioso que estaba todo!">Dulce Flor by Kary created the most gorgeous dessert table for my baby shower. She captured my vision perfectly — every single guest complimented how beautiful and delicious everything was. Thank you Kary!</p>
+      <div class="reviewer"><div class="reviewer-avatar">A</div><div><p class="reviewer-name">Ashley R.</p><p class="reviewer-sub" data-en="Okatie, SC · Baby Shower Dessert Table" data-es="Okatie, SC · Mesa de Baby Shower">Okatie, SC · Baby Shower Dessert Table</p></div></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="review-text" data-en="The birthday cake Kary made was out of this world! 3 tiers with fresh flowers and gold leaf — it looked like it came straight from a high-end bakery. The whole family was in awe. So grateful for your talent!" data-es="El pastel de cumpleaños que hizo Kary fue increíble. 3 pisos con flores frescas y hoja de oro — parecía de una pastelería de lujo. Toda la familia quedó asombrada.">The birthday cake Kary made was out of this world! 3 tiers with fresh flowers and gold leaf — it looked like it came straight from a high-end bakery. The whole family was in awe. So grateful for your talent!</p>
+      <div class="reviewer"><div class="reviewer-avatar">D</div><div><p class="reviewer-name">Diana M.</p><p class="reviewer-sub" data-en="Hardeeville, SC · 3-Tier Birthday Cake" data-es="Hardeeville, SC · Pastel de Cumpleaños">Hardeeville, SC · 3-Tier Birthday Cake</p></div></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="review-text" data-en="Ordered custom cake pops for a corporate event and everyone loved them! They were beautifully done, on-theme, and packaged so elegantly. Kary was professional, responsive, and so sweet throughout the whole process." data-es="Pedí cake pops para un evento corporativo y a todos les encantaron. Perfectamente decorados, temáticos y empaquetados con elegancia. Kary fue muy profesional y amable.">Ordered custom cake pops for a corporate event and everyone loved them! They were beautifully done, on-theme, and packaged so elegantly. Kary was professional, responsive, and so sweet throughout the whole process.</p>
+      <div class="reviewer"><div class="reviewer-avatar">C</div><div><p class="reviewer-name">Carmen S.</p><p class="reviewer-sub" data-en="Bluffton, SC · Corporate Cake Pops" data-es="Bluffton, SC · Cake Pops Corporativos">Bluffton, SC · Corporate Cake Pops</p></div></div>
+    </div>
+    <div class="review-card reveal">
+      <div class="stars">★★★★★</div>
+      <p class="review-text" data-en="I cannot say enough good things about Kary and Dulce Flor! She went above and beyond for our wedding. The cake was stunning, delicious, and exactly what we dreamed of. She truly puts her heart into every single creation!" data-es="No tengo palabras para elogiar a Kary y Dulce Flor. Se superó para nuestra boda. El pastel era impresionante, delicioso y exactamente lo que soñábamos.">I cannot say enough good things about Kary and Dulce Flor! She went above and beyond for our wedding. The cake was stunning, delicious, and exactly what we dreamed of. She truly puts her heart into every single creation!</p>
+      <div class="reviewer"><div class="reviewer-avatar">S</div><div><p class="reviewer-name">Sofia & Carlos</p><p class="reviewer-sub" data-en="Hilton Head Island · Wedding Cake" data-es="Hilton Head Island · Pastel de Boda">Hilton Head Island · Wedding Cake</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- NOTICE -->
+<section id="notice">
+  <h3 data-en="Important Order Information" data-es="Información Importante del Pedido">Important Order Information</h3>
+  <p style="font-size:13px;color:rgba(255,250,247,0.6);max-width:580px;margin:0 auto" data-en="We want your experience with Dulce Flor to be smooth, sweet, and stress-free from start to finish." data-es="Queremos que tu experiencia con Dulce Flor sea perfecta y sin estrés de principio a fin.">We want your experience with Dulce Flor to be smooth, sweet, and stress-free from start to finish.</p>
+  <div class="notice-grid">
+    <div class="n-item reveal"><div class="n-icon">🛍</div><p data-en="<strong>Pickup Orders</strong><br>Most orders are available for local pickup. Delivery may be available depending on distance for an additional fee." data-es="<strong>Pedidos para Recoger</strong><br>La mayoría de pedidos se recogen localmente. La entrega puede estar disponible con cargo adicional."><strong>Pickup Orders</strong><br>Most orders are available for local pickup. Delivery may be available depending on distance for an additional fee.</p></div>
+    <div class="n-item reveal"><div class="n-icon">💬</div><p data-en="<strong>Personal Consultation</strong><br>After your inquiry, Kary will personally contact you by phone or text to discuss all details, design, and pricing." data-es="<strong>Consulta Personal</strong><br>Después de tu consulta, Kary te contactará por teléfono o mensaje para discutir todos los detalles y precio."><strong>Personal Consultation</strong><br>After your inquiry, Kary will personally contact you by phone or text to discuss all details, design, and pricing.</p></div>
+    <div class="n-item reveal"><div class="n-icon">💛</div><p data-en="<strong>Deposits & Payments</strong><br>A deposit may be required after order confirmation. No online payments are collected through this website." data-es="<strong>Depósitos y Pagos</strong><br>Puede requerirse un depósito al confirmar el pedido. No se recogen pagos en línea en este sitio."><strong>Deposits & Payments</strong><br>A deposit may be required after order confirmation. No online payments are collected through this website.</p></div>
+  </div>
+</section>
+
+<!-- ORDER FORM -->
+<section id="order">
+  <p class="section-eyebrow" data-en="Order Inquiry" data-es="Consulta de Pedido">Order Inquiry</p>
+  <h2 class="section-title" data-en="Let's Create Something<br><em>Beautiful Together</em>" data-es="Creemos Algo<br><em>Hermoso Juntos</em>">Let's Create Something<br><em>Beautiful Together</em></h2>
+  <p class="section-lead" data-en="This is not checkout. Send your request and Kary will call or text you at the earliest convenience to confirm availability, details, pricing, and deposit if needed." data-es="Esto no es un checkout. Envía tu solicitud y Kary te llamará o escribirá lo antes posible para confirmar disponibilidad, detalles, precio y depósito si es necesario.">This is not checkout. Send your request and Kary will call or text you at the earliest convenience to confirm availability, details, pricing, and deposit if needed.</p>
+  <div class="process-card reveal">
+    <div class="process-step"><span>1</span><h4 data-en="Send Request" data-es="Envía Solicitud">Send Request</h4><p data-en="Tell us what you need, your date, servings, and inspiration." data-es="Cuéntanos qué necesitas, fecha, porciones e inspiración.">Tell us what you need, your date, servings, and inspiration.</p></div>
+    <div class="process-step"><span>2</span><h4 data-en="Kary Contacts You" data-es="Kary Te Contacta">Kary Contacts You</h4><p data-en="You will receive a call or text to confirm details and availability." data-es="Recibirás llamada o texto para confirmar detalles y disponibilidad.">You will receive a call or text to confirm details and availability.</p></div>
+    <div class="process-step"><span>3</span><h4 data-en="Pickup or Delivery" data-es="Pickup o Delivery">Pickup or Delivery</h4><p data-en="Most orders are pickup. Delivery may be available for an extra charge by location." data-es="La mayoría de pedidos son pickup. Delivery puede estar disponible con costo adicional según ubicación.">Most orders are pickup. Delivery may be available for an extra charge by location.</p></div>
+  </div>
+  <div class="form-wrap" style="padding:40px;background:var(--pink-section);border-radius:16px;box-shadow:0 20px 60px rgba(232,56,110,0.08);">
+    <iframe
+      src="https://api.leadconnectorhq.com/widget/form/vWge9cJgSwM7ZLiJt0SK"
+      style="width:100%;height:685px;border:none;border-radius:8px"
+      id="inline-vWge9cJgSwM7ZLiJt0SK"
+      data-layout="{'id':'INLINE'}"
+      data-trigger-type="alwaysShow"
+      data-trigger-value=""
+      data-activation-type="alwaysActivated"
+      data-activation-value=""
+      data-deactivation-type="neverDeactivate"
+      data-deactivation-value=""
+      data-form-name="Form 2"
+      data-height="685"
+      data-layout-iframe-id="inline-vWge9cJgSwM7ZLiJt0SK"
+      data-form-id="vWge9cJgSwM7ZLiJt0SK"
+      title="Dulce Flor Inquiry Form">
+    </iframe>
+    <p style="text-align:center;font-size:11px;color:var(--text-light);margin-top:14px" data-en="Inquiry form only — no payment collected here." data-es="Solo formulario de consulta — no se recogen pagos aquí.">Inquiry form only — no payment collected here.</p>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div style="background:linear-gradient(135deg,var(--pink-deep) 0%,#F472A0 100%);padding:80px 60px;text-align:center;position:relative;overflow:hidden;">
+  <div style="position:absolute;top:-60px;left:-60px;width:240px;height:240px;border-radius:50%;background:rgba(255,255,255,0.06)"></div>
+  <div style="position:absolute;bottom:-80px;right:-40px;width:300px;height:300px;border-radius:50%;background:rgba(255,255,255,0.05)"></div>
+  <p style="font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,0.75);margin-bottom:12px" data-en="Ready to Order?" data-es="¿Lista para Ordenar?">Ready to Order?</p>
+  <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(32px,5vw,64px);color:white;margin-bottom:18px;line-height:1.1" data-en="Let's Make Your Celebration<br><em>Unforgettably Sweet</em>" data-es="Hagamos Tu Celebración<br><em>Inolvidablemente Dulce</em>">Let's Make Your Celebration<br><em>Unforgettably Sweet</em></h2>
+  <p style="font-size:15px;color:rgba(255,255,255,0.85);margin-bottom:14px;max-width:500px;margin-left:auto;margin-right:auto;line-height:1.8" data-en="Call or text Kary directly — she personally handles every order." data-es="Llama o escríbele directamente a Kary — ella maneja personalmente cada pedido.">Call or text Kary directly — she personally handles every order.</p>
+  <p style="font-family:'Cormorant Garamond',serif;font-size:clamp(36px,6vw,72px);color:white;font-weight:600;margin-bottom:34px;letter-spacing:.05em;text-shadow:0 2px 20px rgba(0,0,0,0.15)"><a href="tel:5617275132" style="color:white;text-decoration:none;">561 · 727 · 5132</a></p>
+  <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+    <a href="#order" style="background:white;color:var(--pink-deep);padding:16px 38px;font-family:'Montserrat',sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-radius:2px;" data-en="Place an Inquiry" data-es="Hacer Consulta">Place an Inquiry</a>
+    <a href="sms:5617275132" style="background:transparent;color:white;padding:15px 38px;font-family:'Montserrat',sans-serif;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border-radius:2px;border:1.5px solid rgba(255,255,255,0.7)" data-en="Text Kary" data-es="Escribirle a Kary">Text Kary</a>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div>
+      <span class="footer-logo">Dulce Flor <em style="font-style:italic">by Kary</em></span>
+      <p class="footer-tagline" data-en="Custom Cakes & Sweet Treats · Made Sweet With Love" data-es="Pasteles Personalizados · Hechos Con Amor">Custom Cakes & Sweet Treats · Made Sweet With Love</p>
+      <p class="footer-desc" data-en="A boutique home-based bakery serving the South Carolina Lowcountry with handcrafted luxury desserts for every occasion." data-es="Una pastelería artesanal boutique en el Lowcountry de Carolina del Sur con postres de lujo hechos a mano.">A boutique home-based bakery serving the South Carolina Lowcountry with handcrafted luxury desserts for every occasion.</p>
+      <div class="socials">
+        <a href="https://www.instagram.com/dulce_flor_2024/" target="_blank" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+        <a href="https://www.facebook.com/profile.php?id=61579018716419" target="_blank" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+        <a href="tel:5617275132" aria-label="Call us"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4 class="footer-h" data-en="Services" data-es="Servicios">Services</h4>
+      <ul class="footer-ul">
+        <li data-en="Custom Cakes" data-es="Pasteles Personalizados">Custom Cakes</li>
+        <li>Cake Pops</li>
+        <li data-en="Dessert Tables" data-es="Mesas de Postres">Dessert Tables</li>
+        <li data-en="Graduation Desserts" data-es="Graduaciones">Graduation Desserts</li>
+        <li data-en="Birthday Desserts" data-es="Cumpleaños">Birthday Desserts</li>
+        <li data-en="Wedding Cakes" data-es="Pasteles de Boda">Wedding Cakes</li>
+      </ul>
+    </div>
+    <div>
+      <h4 class="footer-h" data-en="Service Areas" data-es="Áreas de Servicio">Service Areas</h4>
+      <ul class="footer-ul">
+        <li>Bluffton, SC</li>
+        <li>Hilton Head Island, SC</li>
+        <li>Hardeeville, SC</li>
+        <li>Okatie, SC</li>
+        <li data-en="Surrounding Lowcountry" data-es="Lowcountry y alrededores">Surrounding Lowcountry</li>
+      </ul>
+      <p style="margin-top:20px;font-size:16px;color:var(--gold);font-family:'Cormorant Garamond',serif;letter-spacing:.06em">561-727-5132</p>
+    </div>
+  </div>
+  <div class="footer-bottom" style="margin-bottom:0;padding-bottom:0">
+    <span data-en="© 2026 Dulce Flor by Kary. All rights reserved." data-es="© 2026 Dulce Flor by Kary. Todos los derechos reservados.">© 2026 Dulce Flor by Kary. All rights reserved.</span>
+    <span data-en="Operating under SC Cottage Food Law · Made Sweet With Love ♥" data-es="Ley Cottage de SC · Hecho Con Amor ♥">Operating under SC Cottage Food Law · Made Sweet With Love ♥</span>
+  </div>
+</footer>
+
+<script>
+// ── LANGUAGE ──
+var lang='en';
+function setLang(l){
+  lang=l;
+  document.getElementById('btn-en').classList.toggle('active',l==='en');
+  document.getElementById('btn-es').classList.toggle('active',l==='es');
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    var v=el.getAttribute('data-'+l);
+    if(v&&el.tagName!=='INPUT'&&el.tagName!=='TEXTAREA')el.innerHTML=v;
+  });
+}
+
+// ── HAMBURGER MENU ──
+function toggleMenu(){
+  var nl = document.getElementById('navLinks');
+  nl.classList.toggle('open');
+}
+// Close menu when a nav link is clicked
+document.addEventListener('DOMContentLoaded', function(){
+  document.querySelectorAll('#navLinks a').forEach(function(a){
+    a.addEventListener('click', function(){
+      document.getElementById('navLinks').classList.remove('open');
+    });
+  });
+});
+
+// ── SCROLL ──
+window.addEventListener('scroll',function(){
+  document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+});
+
+// ── REVEAL ON SCROLL ──
+var obs=new IntersectionObserver(function(entries){
+  entries.forEach(function(e){if(e.isIntersecting)e.target.classList.add('visible');});
+},{threshold:.1});
+document.querySelectorAll('.reveal').forEach(function(el){obs.observe(el);});
+</script>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" onclick="lbClose()">
+  <button id="lb-close" onclick="lbClose()" title="Close">✕</button>
+  <button id="lb-prev" onclick="lbNav(-1);event.stopPropagation()">&#8592;</button>
+  <img id="lb-img" src="" alt="Gallery image">
+  <button id="lb-next" onclick="lbNav(1);event.stopPropagation()">&#8594;</button>
+  <div id="lb-counter"></div>
+</div>
+
+<!-- SYLVIA CHATBOT -->
+<button id="sylvia-btn" onclick="sylviaToggle()">
+  <div class="sylvia-avatar-sm">🌸</div>
+  <span>Chat with Sylvia</span>
+</button>
+<div id="sylvia-chat">
+  <div class="sylvia-header">
+    <div class="sylvia-avatar">🌸</div>
+    <div class="sylvia-info">
+      <div class="sylvia-name">Sylvia Flores</div>
+      <div class="sylvia-role">Dulce Flor Assistant</div>
+      <div class="sylvia-status"><div class="sylvia-dot"></div><span class="sylvia-status-txt">Online now</span></div>
+    </div>
+    <button id="sylvia-close-btn" onclick="sylviaToggle()">✕</button>
+  </div>
+  <div id="sylvia-messages"></div>
+  <div class="quick-replies" id="quick-replies"></div>
+  <div class="sylvia-input-row">
+    <input id="sylvia-input" type="text" placeholder="Ask me anything..." onkeydown="if(event.key==='Enter')sylviaSend()">
+    <button id="sylvia-send" onclick="sylviaSend()"><svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M2 21l21-9L2 3v7l15 2-15 2v7z"/></svg></button>
+  </div>
+</div>
+
+<script>
+// ── LIGHTBOX ──
+var lbSrcs=[];
+document.querySelectorAll('.g-item img').forEach(function(img){lbSrcs.push(img.src);});
+var lbCurrent=0;
+function lbOpen(idx){lbCurrent=idx;document.getElementById('lb-img').src=lbSrcs[idx];document.getElementById('lb-counter').textContent=(idx+1)+' / '+lbSrcs.length;document.getElementById('lightbox').style.display='flex';document.body.style.overflow='hidden';}
+function lbClose(){document.getElementById('lightbox').style.display='none';document.body.style.overflow='';}
+function lbNav(dir){lbCurrent=(lbCurrent+dir+lbSrcs.length)%lbSrcs.length;document.getElementById('lb-img').src=lbSrcs[lbCurrent];document.getElementById('lb-counter').textContent=(lbCurrent+1)+' / '+lbSrcs.length;}
+document.addEventListener('keydown',function(e){if(document.getElementById('lightbox').style.display!=='flex')return;if(e.key==='Escape')lbClose();if(e.key==='ArrowRight')lbNav(1);if(e.key==='ArrowLeft')lbNav(-1);});
+
+// ── SYLVIA ──
+var _open=false,_greeted=false,_lang='en';
+function detectLang(t){return /hola|gracias|buenos|buenas|cómo|como|qué|que|cuánto|cuanto|precio|pedido|orden|entrega|área|area|dónde|donde|servicio|pastel|torta|postre|dulce|necesito|quiero|ayuda|habla|español/i.test(t)?'es':'en';}
+var KB={quick:{en:["What do you make?","How do I order?","Service areas","Pricing info","Pickup or delivery?","About Kary"],es:["¿Qué hacen?","¿Cómo ordeno?","Áreas de servicio","Precios","¿Pickup o entrega?","Sobre Kary"]},greet:{en:"Hi! I'm Sylvia Flores 🌸, your Dulce Flor assistant. I can help in <strong>English or Spanish</strong> — just write in whichever you prefer! How can I help you today?",es:"¡Hola! Soy Sylvia Flores 🌸, tu asistente de Dulce Flor. Puedo ayudarte en <strong>español o inglés</strong> — ¡escribe en el idioma que prefieras! ¿Cómo puedo ayudarte hoy?"},r:{order:{en:"Ordering is easy! 🎂 Fill out our <strong>Order Inquiry</strong> form with your name, phone, event date, and what you have in mind. Kary will personally call or text you to finalize every detail!",es:"¡Ordenar es fácil! 🎂 Completa nuestro formulario de <strong>Consulta de Pedido</strong> con tu nombre, teléfono, fecha del evento y lo que tienes en mente. ¡Kary te contactará personalmente!"},services:{en:"We make all kinds of sweet magic! 🍰<br>• <strong>Custom Cakes</strong><br>• <strong>Cake Pops</strong><br>• <strong>Dessert Tables</strong><br>• <strong>Graduation Cakes</strong><br>• <strong>Birthday Cakes</strong><br>• <strong>Elegant Sweets</strong>",es:"¡Hacemos todo tipo de magia dulce! 🍰<br>• <strong>Pasteles Personalizados</strong><br>• <strong>Cake Pops</strong><br>• <strong>Mesas de Postres</strong><br>• <strong>Pasteles de Graduación</strong><br>• <strong>Pasteles de Cumpleaños</strong><br>• <strong>Dulces Elegantes</strong>"},price:{en:"Everything is custom, so pricing depends on design, size & servings. 💛 Submit an inquiry and Kary will give you a personal quote!",es:"Todo es personalizado — el precio depende del diseño, tamaño y porciones. 💛 ¡Envía una consulta y Kary te dará una cotización personal!"},area:{en:"We serve the SC Lowcountry! 🌿<br>• Bluffton<br>• Hilton Head Island<br>• Hardeeville<br>• Okatie<br>• Surrounding areas",es:"¡Servimos el Lowcountry de SC! 🌿<br>• Bluffton<br>• Hilton Head Island<br>• Hardeeville<br>• Okatie<br>• Áreas cercanas"},delivery:{en:"Most orders are <strong>local pickup</strong> 🛍. Delivery may be available for an extra fee. Kary will go over the details with you!",es:"La mayoría son para <strong>recoger localmente</strong> 🛍. La entrega puede estar disponible con costo adicional."},deposit:{en:"A deposit may be required after order confirmation. 💳 No payments collected here — everything handled directly with Kary.",es:"Puede requerirse un depósito al confirmar. 💳 No se recogen pagos aquí — todo se maneja con Kary."},kary:{en:"Chef Kary is the heart of Dulce Flor! 👩‍🍳 Crafting custom desserts in the SC Lowcountry since 2024 — every order made from scratch with love.",es:"¡Chef Kary es el corazón de Dulce Flor! 👩‍🍳 Desde 2024 crea postres personalizados en el Lowcountry de SC."},contact:{en:"Reach Kary at 📞 <strong>561-727-5132</strong> — call or text anytime! Or use the Order Inquiry form.",es:"Contacta a Kary al 📞 <strong>561-727-5132</strong> — ¡llama o escríbele cuando quieras!"},thanks:{en:"You're so welcome! 💕 Anything else I can help with?",es:"¡Con mucho gusto! 💕 ¿Algo más en lo que pueda ayudarte?"},fallback:{en:"Great question! For the most accurate answer, reach Kary at <strong>561-727-5132</strong> or use our Order Inquiry form. 🌸",es:"¡Buena pregunta! Contacta a Kary al <strong>561-727-5132</strong> o usa el formulario. 🌸"}}};
+function sylviaToggle(){_open=!_open;var c=document.getElementById('sylvia-chat');c.style.display=_open?'flex':'none';if(_open&&!_greeted){_greeted=true;setTimeout(function(){addMsg('bot',KB.greet[_lang]);setTimeout(function(){showQR(KB.quick[_lang]);},500);},300);}if(_open)setTimeout(function(){document.getElementById('sylvia-input').focus();},300);}
+function addMsg(type,text){var el=document.getElementById('sylvia-messages');var d=document.createElement('div');d.className='msg '+type;d.innerHTML=text;el.appendChild(d);el.scrollTop=el.scrollHeight;if(type==='user')showQR([]);}
+function showQR(opts){var qr=document.getElementById('quick-replies');qr.innerHTML='';opts.forEach(function(o){var b=document.createElement('button');b.className='qr-btn';b.textContent=o;b.onclick=function(){respond(o);};qr.appendChild(b);});}
+function typing(){var el=document.getElementById('sylvia-messages');var d=document.createElement('div');d.className='msg bot';d.id='typing-bubble';d.innerHTML='<div class="typing"><span></span><span></span><span></span></div>';el.appendChild(d);el.scrollTop=el.scrollHeight;}
+function rmTyping(){var t=document.getElementById('typing-bubble');if(t)t.remove();}
+function sylviaSend(){var inp=document.getElementById('sylvia-input');var v=inp.value.trim();if(!v)return;inp.value='';respond(v);}
+function respond(text){if(detectLang(text)==='es')_lang='es';else if(/hello|hi|how|what|order|price|delivery|pickup|about|thank|area|make|cost/i.test(text))_lang='en';addMsg('user',text);typing();document.getElementById('sylvia-input').placeholder=_lang==='es'?'Escríbeme algo...':'Ask me anything...';var r=getReply(text.toLowerCase());setTimeout(function(){rmTyping();addMsg('bot',r.t);showQR(r.q||[]);},800+Math.random()*400);}
+function getReply(t){var l=_lang;var fup=l==='es'?["¿Cómo ordeno?","Contactar a Kary"]:["How do I order?","Contact Kary"];if(t.match(/order|inquir|request|book|pedido|solicitar/))return{t:KB.r.order[l],q:l==='es'?["¿Qué hacen?","Precios"]:["What do you make?","Pricing info"]};if(t.match(/what|make|offer|service|cake|dessert|qué|hacen|pastel|postre/))return{t:KB.r.services[l],q:l==='es'?["¿Cómo ordeno?","Precios"]:["How do I order?","Pricing info"]};if(t.match(/pric|cost|how much|precio|costo|cuánto/))return{t:KB.r.price[l],q:fup};if(t.match(/area|where|bluffton|hilton|hardeeville|okatie|lowcountry|dónde|área/))return{t:KB.r.area[l],q:fup};if(t.match(/pickup|deliver|entrega|recog/))return{t:KB.r.delivery[l],q:fup};if(t.match(/deposit|pay|pago|depósito/))return{t:KB.r.deposit[l],q:fup};if(t.match(/kary|chef|about|quién|sobre/))return{t:KB.r.kary[l],q:l==='es'?["¿Qué hacen?","¿Cómo ordeno?"]:["What do you make?","How do I order?"]};if(t.match(/contact|phone|call|text|contacto|teléfono/))return{t:KB.r.contact[l],q:fup};if(t.match(/thank|gracias|great|perfect/))return{t:KB.r.thanks[l],q:KB.quick[l]};if(t.match(/hi|hello|hey|hola|buenos/))return{t:l==='es'?"¡Hola! 🌸 ¿En qué puedo ayudarte?":"Hello! 🌸 How can I help you today?",q:KB.quick[l]};return{t:KB.r.fallback[l],q:fup};}
+</script>
+
+<script src="https://link.msgsndr.com/js/form_embed.js"></script>
+</body></html>
