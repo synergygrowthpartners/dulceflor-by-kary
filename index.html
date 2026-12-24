@@ -347,6 +347,98 @@ footer{background:linear-gradient(160deg,#1A0510 0%,#2D0A1A 100%);padding:64px 6
   #sylvia-chat{left:10px!important;right:10px!important;width:auto!important;bottom:78px!important}
   #sylvia-btn{right:16px!important;bottom:18px!important;padding:12px 16px!important;font-size:12px!important}
 }
+
+/* 2027 website refresh: existing brand with more breathing room and actual bakery photography. */
+:root{--pink-deep:#A92655;--pink-bright:#DE7DA4;--pink-section:#FFF5F4;--text-mid:#60263D;--gold:#A77B46}
+body{line-height:1.6}
+section[id]{scroll-margin-top:88px}
+nav{padding:18px clamp(24px,4vw,64px);background:#fffaf9;box-shadow:0 2px 10px #4d203309}
+.nav-logo{color:var(--burgundy);font-size:27px;letter-spacing:.02em}.nav-logo span{color:#A92655}
+.nav-links{gap:24px}.nav-links a{font-size:12px;letter-spacing:.07em;font-weight:600}
+#hero{padding:0;margin-top:70px;min-height:0;display:grid;grid-template-columns:1fr 1fr;background:#FFF4F1;align-items:stretch}
+.hero-bg{position:relative;inset:auto;order:2;min-height:620px}
+.hero-bg img{object-position:center 44%;width:100%;height:100%;position:absolute;inset:0}
+.hero-bg::after{background:none}
+.hero-inner{order:1;max-width:760px;padding:80px 6vw 72px;align-self:center;z-index:1}
+.hero-eyebrow{color:#8A3A50;letter-spacing:.12em;font-size:12px}.hero-eyebrow::before{display:none}
+.hero-title{color:#331522;text-shadow:none;font-size:clamp(45px,4.6vw,76px);margin-bottom:24px;line-height:1.02}
+.hero-title em{color:#A92655}
+.hero-sub{color:#502A37;font-weight:500;font-size:16px;line-height:1.7;margin-bottom:18px}
+.hero-loc,.hero-loc span{color:#6D4553;font-size:13px}
+.hero-phone{color:#6F3149;font-size:22px;letter-spacing:.035em;text-shadow:none;margin:0}
+.hero-inner>div[style*="margin-bottom:32px"]{margin-bottom:17px!important}
+.hero-pill{background:#fff8f6!important;color:#71354D!important;border:1px solid #d7a0ae!important;font-size:10px}
+.btn-primary,.btn-outline,.btn-secondary{border-radius:30px;letter-spacing:.02em;font-size:14px;font-weight:700;text-transform:none;padding:14px 23px;min-height:48px}
+.btn-primary{background:#A92655;color:white}
+.btn-outline,.btn-secondary{border:1.5px solid #A92655;color:#A92655;background:transparent}
+.btn-outline:hover,.btn-secondary:hover{background:#FFF; color:#8A2148}
+.btn-group{gap:12px}.scroll-hint{display:none}
+.trust-strip{background:#522039!important}
+.trust-number{font-size:32px!important}
+.trust-label{font-size:12px!important}
+.divider{padding:10px 0}
+section{padding:76px 48px}
+.section-title{font-size:clamp(34px,4vw,56px);font-weight:500;line-height:1.12}
+.section-lead{font-size:16px;line-height:1.7;margin-bottom:34px}
+.services-grid{gap:20px}.service-card{border:1px solid #edd3db;box-shadow:none;padding-bottom:24px}
+.service-img{height:250px;object-position:center}
+.service-card p{font-size:14px}.service-card h3{font-weight:600;font-size:28px}
+.service-quote{display:inline-block;margin:16px auto 0;color:#A92655;font-size:13px;font-weight:700;text-underline-offset:3px;padding:8px 12px}
+#gallery{background:#FFF3F0}
+.gallery-masonry{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.g-item{height:auto!important;min-height:0!important;aspect-ratio:4/5;border-radius:12px;box-shadow:none}
+.g-item img{object-position:center!important}
+.gallery-action{text-align:center;margin-top:28px}
+#about .about-content p{font-size:16px}
+.order-options{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:0 auto 20px}
+.btn-secondary{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+#order .form-wrap{background:#fff!important;padding:18px!important;box-shadow:0 8px 30px #4d203309!important;border:1px solid #e8cbd5}
+#order .section-lead{margin-bottom:24px}
+:focus-visible{outline:3px solid #A92655;outline-offset:4px}
+@media(max-width:768px){
+ nav{padding:12px 16px!important}
+ #hero{display:flex;flex-direction:column;margin-top:56px;padding:0!important;min-height:0}
+ .hero-inner{order:1;padding:32px 22px!important;max-width:none;width:100%}
+ .hero-bg{order:2;min-height:0;height:340px}
+ .hero-title{font-size:clamp(39px,10vw,54px)!important;margin-bottom:16px}
+ .hero-sub{font-size:15px}.hero-eyebrow{margin-bottom:15px;font-size:11px}
+ .hero-phone{font-size:20px!important}
+ .hero-mini-trust{margin-bottom:10px}
+ .btn-group{gap:10px}.btn-primary,.btn-outline{font-size:14px}
+ section{padding:48px 18px!important}
+ .services-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px}
+ .service-img{height:170px;margin-bottom:12px}.service-card h3{font-size:22px;padding:0 8px;line-height:1.1}.service-card p{font-size:13px;padding:0 10px}
+ .gallery-masonry{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px}
+ .section-lead{font-size:15px}
+ #order .form-wrap{padding:4px!important;border:none}
+ #sylvia-chat{max-height:70vh}
+}
+@media(max-width:350px){.services-grid{grid-template-columns:1fr!important}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal{opacity:1!important;transform:none!important}}
+
+@media(min-width:769px){.gallery-masonry{grid-template-columns:repeat(4,minmax(0,1fr))}.g-item{aspect-ratio:auto;height:clamp(235px,28vw,390px)!important}.g-item:first-child{grid-column:span 2}.hero-bg img{object-position:center center}}
+
+#hero{grid-template-columns:minmax(0,0.9fr) minmax(0,1.1fr)}
+.hero-inner{padding:60px 4.5vw 54px}
+.hero-title{font-size:clamp(42px,4.2vw,67px)}
+.hero-bg{display:grid;grid-template-columns:minmax(0,1.42fr) minmax(0,1fr);grid-template-rows:1fr 1fr;gap:12px;min-height:550px;padding:20px 24px 20px 0;background:#fff4f1}
+.hero-bg>div{position:relative;min-width:0;min-height:0;border-radius:18px;overflow:hidden;background:#ead1cd}
+.hero-bg .hero-cake-feature{grid-row:span 2}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-cake-feature img{object-position:center center}
+.hero-cake-accent img{object-position:center 42%}
+.hero-contact{font-size:13px;margin:18px 0 0;color:#6d4553}
+.hero-contact a{font-weight:700;color:#A92655;text-decoration:none}
+.hero-contact a:hover{text-decoration:underline}
+.hero-mini-trust{margin-bottom:18px}
+@media(max-width:768px){
+ .hero-inner{padding:26px 20px 22px!important}
+ .hero-title{font-size:clamp(38px,9.5vw,53px)!important}
+ .hero-bg{height:310px;min-height:310px;padding:0 16px 18px;gap:8px;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr)}
+ .hero-bg>div{border-radius:12px}
+ .hero-contact{margin-top:12px}
+ .hero-mini-trust{margin-bottom:15px}
+}
 </style>
 </head><body>
 <!-- NAV -->
@@ -357,14 +449,14 @@ footer{background:linear-gradient(160deg,#1A0510 0%,#2D0A1A 100%);padding:64px 6
     <li><a href="#services" data-en="Services" data-es="Servicios">Services</a></li>
     <li><a href="#gallery" data-en="Gallery" data-es="Galería">Gallery</a></li>
     <li><a href="#reviews" data-en="Reviews" data-es="Reseñas">Reviews</a></li>
-    <li><a href="#order" data-en="Order Inquiry" data-es="Hacer Pedido">Order Inquiry</a></li>
+    <li><a href="#order" data-en="Request a Quote" data-es="Hacer Pedido">Request a Quote</a></li>
   </ul>
   <div style="display:flex;align-items:center;gap:12px;">
     <div id="lang-toggle">
       <button class="active" onclick="setLang('en')" id="btn-en">EN</button>
       <button onclick="setLang('es')" id="btn-es">ES</button>
     </div>
-    <button class="nav-ham" id="navHam" onclick="toggleMenu()" aria-label="Menu">
+    <button class="nav-ham" id="navHam" onclick="toggleMenu()" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
       <span></span><span></span><span></span>
     </button>
   </div>
@@ -373,27 +465,27 @@ footer{background:linear-gradient(160deg,#1A0510 0%,#2D0A1A 100%);padding:64px 6
 <!-- HERO -->
 <section id="hero">
   <div class="hero-bg">
-    <img src="https://images.unsplash.com/photo-1612203985729-70726954388c?w=1800&q=80&fit=crop&crop=center" alt="Luxury custom cake" loading="eager" onerror="this.parentElement.style.background='linear-gradient(135deg,#E8386E 0%,#F472A0 100%)'">
+    <div class="hero-cake-feature"><img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b7e7c5a2f715a9e14.png" alt="Kary’s white birthday cake with pink floral details" loading="eager"></div>
+    <div class="hero-cake-accent"><img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6d069d64aa5d3392a1.png" alt="Pink heart cake with black bows created by Kary" loading="eager"></div>
+    <div class="hero-cake-accent"><img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b069d64aa5d339269.png" alt="Kary’s strawberry-topped mosaic gelatin dessert" loading="eager"></div>
   </div>
   <div class="hero-inner">
     <div class="hero-eyebrow" data-en="✦ Bluffton · Hilton Head · Lowcountry SC" data-es="✦ Bluffton · Hilton Head · Lowcountry SC">✦ Bluffton · Hilton Head · Lowcountry SC</div>
-    <h1 class="hero-title" data-en="Custom Cakes & Desserts<br><em>Made From Home</em>" data-es="Pasteles y Postres<br><em>Hechos en Casa</em>">Custom Cakes & Desserts<br><em>Made From Home</em></h1>
-    <p class="hero-sub" data-en="Custom cakes, cake pops, and sweet treats for birthdays, graduations, weddings, and special moments — made from scratch in the Lowcountry." data-es="Pasteles personalizados, cake pops y postres para cumpleaños, graduaciones, bodas y momentos especiales — hechos desde cero en el Lowcountry.">Custom cakes, cake pops, and sweet treats for birthdays, graduations, weddings, and special moments — made from scratch in the Lowcountry.</p>
+    <h1 class="hero-title" data-en="Custom cakes, made<br><em>for your moment.</em>" data-es="Pasteles hechos<br><em>para tu momento.</em>">Custom cakes, made<br><em>for your moment.</em></h1>
+    <p class="hero-sub" data-en="Handcrafted cakes and desserts, designed around your celebration. Made with love in the South Carolina Lowcountry." data-es="Pasteles y postres artesanales, personalizados para tu celebración. Hechos con amor en el Lowcountry de Carolina del Sur.">Handcrafted cakes and desserts, designed around your celebration. Made with love in the South Carolina Lowcountry.</p>
     <p class="hero-loc" data-en="Serving <span>Bluffton · Hardeeville · Hilton Head Island · Okatie</span> & surrounding Lowcountry areas" data-es="Servimos en <span>Bluffton · Hardeeville · Hilton Head Island · Okatie</span> y áreas cercanas">Serving <span>Bluffton · Hardeeville · Hilton Head Island · Okatie</span> & surrounding Lowcountry areas</p>
     <div class="hero-mini-trust">
       <span class="hero-pill" data-en="Pickup Available" data-es="Pickup Disponible">Pickup Available</span>
       <span class="hero-pill" data-en="Delivery Upon Request" data-es="Delivery Disponible">Delivery Upon Request</span>
       <span class="hero-pill" data-en="SC Cottage Food" data-es="Ley Cottage SC">SC Cottage Food</span>
     </div>
-    <div style="margin-bottom:32px;animation:fadeUp .8s .38s ease both">
-      <a href="tel:5617275132" class="hero-phone" style="display:block;text-decoration:none;">561 · 727 · 5132</a>
-    </div>
     <div class="btn-group">
-      <a href="#order" class="btn-primary" data-en="Request an Order" data-es="Solicitar Pedido">Request an Order</a>
-      <a href="#gallery" class="btn-outline" data-en="View Creations" data-es="Ver Creaciones">View Creations</a>
+      <a href="#order" class="btn-primary" data-en="Request a custom quote" data-es="Solicitar cotización">Request a custom quote</a>
+      <a href="#gallery" class="btn-outline" data-en="Explore the gallery" data-es="Ver la galería">Explore the gallery</a>
     </div>
+    <p class="hero-contact"><span data-en="Prefer to talk?" data-es="¿Prefieres hablar?">Prefer to talk?</span> <a href="tel:5617275132">561-727-5132</a></p>
   </div>
-  <div class="scroll-hint">
+  <div class="scroll-hint" aria-hidden="true">
     <span>Scroll</span>
     <div class="scroll-arrow"><svg width="12" height="12" viewBox="0 0 12 12" fill="none"><path d="M2 4l4 4 4-4" stroke="rgba(255,250,247,0.6)" stroke-width="1.5" stroke-linecap="round"/></svg></div>
   </div>
@@ -408,6 +500,86 @@ footer{background:linear-gradient(160deg,#1A0510 0%,#2D0A1A 100%);padding:64px 6
   <div class="trust-item"><div class="trust-number">SC</div><div class="trust-label" data-en="Cottage Food" data-es="Ley Cottage">Cottage Food</div></div>
   <div class="trust-item"><div class="trust-number">✦</div><div class="trust-label" data-en="Made With Love" data-es="Hecho Con Amor">Made With Love</div></div>
 </div>
+
+<!-- SERVICES -->
+<section id="services">
+  <p class="section-eyebrow" data-en="What We Create" data-es="Lo Que Creamos">What We Create</p>
+  <h2 class="section-title" data-en="Our Sweet Specialties" data-es="Nuestras Especialidades">Our Sweet Specialties</h2>
+  <p class="section-lead" data-en="Every creation is uniquely yours — designed to reflect your style and bring your sweetest vision to life." data-es="Cada creación es única — diseñada para reflejar tu estilo y hacer realidad tu visión más dulce.">Every creation is uniquely yours — designed to reflect your style and bring your sweetest vision to life.</p>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a14a5267c135509c888426d.jpeg" alt="Custom cakes" onerror="this.style.display='none'">
+      <h3 data-en="Custom Cakes" data-es="Pasteles Personalizados">Custom Cakes</h3>
+      <p data-en="Floral tiers, elegant designs, and themed masterpieces crafted around your vision for every milestone." data-es="Niveles florales, diseños elegantes y creaciones temáticas elaboradas en torno a tu visión.">Floral tiers, elegant designs, and themed masterpieces crafted around your vision for every milestone.</p>
+      <a class="service-quote" href="#order" data-en="Request a quote" data-es="Pedir cotización">Request a quote</a>
+    </div>
+    <div class="service-card reveal">
+      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149f19069d64aa5d33a0f5.jpeg" alt="Cake pops" onerror="this.style.display='none'">
+      <h3 data-en="Cake Pops" data-es="Cake Pops">Cake Pops</h3>
+      <p data-en="Beautifully decorated bite-sized treats — perfect for events, gifts, favor bags, and dessert tables of any theme." data-es="Dulces en miniatura bellamente decorados — perfectos para eventos, regalos y mesas de postres.">Beautifully decorated bite-sized treats — perfect for events, gifts, favor bags, and dessert tables of any theme.</p>
+      <a class="service-quote" href="#order" data-en="Request a quote" data-es="Pedir cotización">Request a quote</a>
+    </div>
+    <div class="service-card reveal">
+      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e88e05851175c80c204.png" alt="Dessert table" onerror="this.style.display='none'">
+      <h3 data-en="Dessert Tables" data-es="Mesas de Postres">Dessert Tables</h3>
+      <p data-en="Coordinated sweet spreads that transform your event into a stunning visual and culinary experience." data-es="Mesas coordinadas que transforman tu evento en una experiencia visual y culinaria impresionante.">Coordinated sweet spreads that transform your event into a stunning visual and culinary experience.</p>
+      <a class="service-quote" href="#order" data-en="Request a quote" data-es="Pedir cotización">Request a quote</a>
+    </div>
+    <div class="service-card reveal">
+      <img class="service-img" style="object-position:center top;" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149ea6e05851175c80c3fb.png" alt="Graduation cake" onerror="this.style.display='none'">
+      <h3 data-en="Graduation Desserts" data-es="Postres de Graduación">Graduation Desserts</h3>
+      <p data-en="Celebrate the big milestone in sweet style — custom designs that honor every graduate's achievement." data-es="Celebra el gran logro con elegancia — diseños personalizados que honran el logro de cada graduado.">Celebrate the big milestone in sweet style — custom designs that honor every graduate's achievement.</p>
+      <a class="service-quote" href="#order" data-en="Request a quote" data-es="Pedir cotización">Request a quote</a>
+    </div>
+    <div class="service-card reveal">
+      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6ba0bd00c015f50b9d.png" alt="Birthday cake" onerror="this.style.display='none'">
+      <h3 data-en="Birthday Desserts" data-es="Postres de Cumpleaños">Birthday Desserts</h3>
+      <p data-en="From elegant adult soirées to whimsical children's parties — unforgettable sweet centerpieces for every age." data-es="Desde elegantes fiestas de adultos hasta cumpleaños infantiles — dulces inolvidables para cada edad.">From elegant adult soirées to whimsical children's parties — unforgettable sweet centerpieces for every age.</p>
+      <a class="service-quote" href="#order" data-en="Request a quote" data-es="Pedir cotización">Request a quote</a>
+    </div>
+    <div class="service-card reveal">
+      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b6cc0eead5cdd2030.png" alt="Elegant sweets" onerror="this.style.display='none'">
+      <h3 data-en="Elegant Sweets" data-es="Dulces Elegantes">Elegant Sweets</h3>
+      <p data-en="Artisan confections, floral-inspired treats, and bespoke sweets for weddings, baby showers & special events." data-es="Confitería artesanal, dulces florales y golosinas a medida para bodas, baby showers y eventos especiales.">Artisan confections, floral-inspired treats, and bespoke sweets for weddings, baby showers & special events.</p>
+      <a class="service-quote" href="#order" data-en="Request a quote" data-es="Pedir cotización">Request a quote</a>
+    </div>
+  </div>
+</section>
+
+<div class="divider">✦ ✿ ✦</div>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <p class="section-eyebrow" data-en="Our Creations" data-es="Nuestras Creaciones">Our Creations</p>
+  <h2 class="section-title" data-en="Made for real celebrations" data-es="Hechos para celebraciones reales">Made for real celebrations</h2>
+  <p class="section-lead" data-en="Explore Kary’s handmade creations. Tap any photo for a closer look, then tell us the style you love." data-es="Explora las creaciones artesanales de Kary. Toca cualquier foto para verla de cerca y cuéntanos cuál estilo te gusta.">Explore Kary’s handmade creations. Tap any photo for a closer look, then tell us the style you love.</p>
+  <div class="gallery-masonry">
+    <div class="g-item" role="button" tabindex="0" aria-label="View gallery photo" onclick="lbOpen(0)" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();lbOpen(0)}">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b069d64aa5d339269.png" alt="Custom cake" style="height:100%;object-position:center top">
+    </div>
+    <div class="g-item" role="button" tabindex="0" aria-label="View gallery photo" onclick="lbOpen(1)" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();lbOpen(1)}">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b3c3aed7c63c227e0.png" alt="Sweet treats" style="height:100%">
+    </div>
+    <div class="g-item" role="button" tabindex="0" aria-label="View gallery photo" onclick="lbOpen(2)" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();lbOpen(2)}">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6d069d64aa5d3392a1.png" alt="Custom cake" style="height:100%">
+    </div>
+    <div class="g-item" role="button" tabindex="0" aria-label="View gallery photo" onclick="lbOpen(3)" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();lbOpen(3)}">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6d1f1059c428fb76c3.png" alt="Custom cake" style="height:100%;object-position:center top">
+    </div>
+    <div class="g-item" role="button" tabindex="0" aria-label="View gallery photo" onclick="lbOpen(4)" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();lbOpen(4)}">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b7e7c5a2f715a9e14.png" alt="Custom cake" style="height:100%">
+    </div>
+    <div class="g-item" role="button" tabindex="0" aria-label="View gallery photo" onclick="lbOpen(5)" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();lbOpen(5)}">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e91e05851175c80c2c8.png" alt="Custom cake" style="height:100%;object-position:center 30%">
+    </div>
+    <div class="g-item" role="button" tabindex="0" aria-label="View gallery photo" onclick="lbOpen(6)" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();lbOpen(6)}">
+      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b3c3aed7c63c227e1.png" alt="Custom cake" style="height:100%;object-position:center top">
+    </div>
+  </div>
+  <p style="text-align:center;margin-top:30px;font-size:13px;color:var(--text-light)" data-en="📸 Follow us on Instagram <strong style='color:var(--pink-deep)'>@dulce_flor_2024</strong> for our latest creations!" data-es="📸 Síguenos en Instagram <strong style='color:var(--pink-deep)'>@dulce_flor_2024</strong> para nuestras últimas creaciones!">📸 Follow us on Instagram <strong style="color:var(--pink-deep)">@dulce_flor_2024</strong> for our latest creations!</p>
+
+  <div class="gallery-action"><a href="#order" class="btn-primary" data-en="Get a quote for your celebration" data-es="Cotiza tu celebración">Get a quote for your celebration</a></div>
+</section>
 
 <!-- ABOUT -->
 <section id="about">
@@ -437,78 +609,6 @@ footer{background:linear-gradient(160deg,#1A0510 0%,#2D0A1A 100%);padding:64px 6
 </section>
 
 <div class="divider">✦ ✿ ✦</div>
-
-<!-- SERVICES -->
-<section id="services">
-  <p class="section-eyebrow" data-en="What We Create" data-es="Lo Que Creamos">What We Create</p>
-  <h2 class="section-title" data-en="Our Sweet Specialties" data-es="Nuestras Especialidades">Our Sweet Specialties</h2>
-  <p class="section-lead" data-en="Every creation is uniquely yours — designed to reflect your style and bring your sweetest vision to life." data-es="Cada creación es única — diseñada para reflejar tu estilo y hacer realidad tu visión más dulce.">Every creation is uniquely yours — designed to reflect your style and bring your sweetest vision to life.</p>
-  <div class="services-grid">
-    <div class="service-card reveal">
-      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a14a5267c135509c888426d.jpeg" alt="Custom cakes" onerror="this.style.display='none'">
-      <h3 data-en="Custom Cakes" data-es="Pasteles Personalizados">Custom Cakes</h3>
-      <p data-en="Floral tiers, elegant designs, and themed masterpieces crafted around your vision for every milestone." data-es="Niveles florales, diseños elegantes y creaciones temáticas elaboradas en torno a tu visión.">Floral tiers, elegant designs, and themed masterpieces crafted around your vision for every milestone.</p>
-    </div>
-    <div class="service-card reveal">
-      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149f19069d64aa5d33a0f5.jpeg" alt="Cake pops" onerror="this.style.display='none'">
-      <h3 data-en="Cake Pops" data-es="Cake Pops">Cake Pops</h3>
-      <p data-en="Beautifully decorated bite-sized treats — perfect for events, gifts, favor bags, and dessert tables of any theme." data-es="Dulces en miniatura bellamente decorados — perfectos para eventos, regalos y mesas de postres.">Beautifully decorated bite-sized treats — perfect for events, gifts, favor bags, and dessert tables of any theme.</p>
-    </div>
-    <div class="service-card reveal">
-      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e88e05851175c80c204.png" alt="Dessert table" onerror="this.style.display='none'">
-      <h3 data-en="Dessert Tables" data-es="Mesas de Postres">Dessert Tables</h3>
-      <p data-en="Coordinated sweet spreads that transform your event into a stunning visual and culinary experience." data-es="Mesas coordinadas que transforman tu evento en una experiencia visual y culinaria impresionante.">Coordinated sweet spreads that transform your event into a stunning visual and culinary experience.</p>
-    </div>
-    <div class="service-card reveal">
-      <img class="service-img" style="object-position:center top;" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149ea6e05851175c80c3fb.png" alt="Graduation cake" onerror="this.style.display='none'">
-      <h3 data-en="Graduation Desserts" data-es="Postres de Graduación">Graduation Desserts</h3>
-      <p data-en="Celebrate the big milestone in sweet style — custom designs that honor every graduate's achievement." data-es="Celebra el gran logro con elegancia — diseños personalizados que honran el logro de cada graduado.">Celebrate the big milestone in sweet style — custom designs that honor every graduate's achievement.</p>
-    </div>
-    <div class="service-card reveal">
-      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6ba0bd00c015f50b9d.png" alt="Birthday cake" onerror="this.style.display='none'">
-      <h3 data-en="Birthday Desserts" data-es="Postres de Cumpleaños">Birthday Desserts</h3>
-      <p data-en="From elegant adult soirées to whimsical children's parties — unforgettable sweet centerpieces for every age." data-es="Desde elegantes fiestas de adultos hasta cumpleaños infantiles — dulces inolvidables para cada edad.">From elegant adult soirées to whimsical children's parties — unforgettable sweet centerpieces for every age.</p>
-    </div>
-    <div class="service-card reveal">
-      <img class="service-img" src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b6cc0eead5cdd2030.png" alt="Elegant sweets" onerror="this.style.display='none'">
-      <h3 data-en="Elegant Sweets" data-es="Dulces Elegantes">Elegant Sweets</h3>
-      <p data-en="Artisan confections, floral-inspired treats, and bespoke sweets for weddings, baby showers & special events." data-es="Confitería artesanal, dulces florales y golosinas a medida para bodas, baby showers y eventos especiales.">Artisan confections, floral-inspired treats, and bespoke sweets for weddings, baby showers & special events.</p>
-    </div>
-  </div>
-</section>
-
-<div class="divider">✦ ✿ ✦</div>
-
-<!-- GALLERY -->
-<section id="gallery">
-  <p class="section-eyebrow" data-en="Our Creations" data-es="Nuestras Creaciones">Our Creations</p>
-  <h2 class="section-title" data-en="A Glimpse of <em>Sweet Artistry</em>" data-es="Un Vistazo de <em>Arte Dulce</em>">A Glimpse of <em>Sweet Artistry</em></h2>
-  <p class="section-lead" data-en="Each piece is one-of-a-kind, handcrafted with the same passion and precision as if it were made for our own family." data-es="Cada pieza es única, elaborada con la misma pasión y precisión como si fuera para nuestra propia familia.">Each piece is one-of-a-kind, handcrafted with the same passion and precision as if it were made for our own family.</p>
-  <div class="gallery-masonry">
-    <div class="g-item tall" style="min-height:460px" onclick="lbOpen(0)">
-      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b069d64aa5d339269.png" alt="Custom cake" style="height:100%;object-position:center top">
-    </div>
-    <div class="g-item" style="height:220px" onclick="lbOpen(1)">
-      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b3c3aed7c63c227e0.png" alt="Sweet treats" style="height:100%">
-    </div>
-    <div class="g-item" style="height:220px" onclick="lbOpen(2)">
-      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6d069d64aa5d3392a1.png" alt="Custom cake" style="height:100%">
-    </div>
-    <div class="g-item" style="height:220px" onclick="lbOpen(3)">
-      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6d1f1059c428fb76c3.png" alt="Custom cake" style="height:100%;object-position:center top">
-    </div>
-    <div class="g-item" style="height:220px" onclick="lbOpen(4)">
-      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b7e7c5a2f715a9e14.png" alt="Custom cake" style="height:100%">
-    </div>
-    <div class="g-item wide" style="height:260px" onclick="lbOpen(5)">
-      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e91e05851175c80c2c8.png" alt="Custom cake" style="height:100%;object-position:center 30%">
-    </div>
-    <div class="g-item" style="height:260px" onclick="lbOpen(6)">
-      <img src="https://assets.cdn.filesafe.space/AGgRTs3evWkJUYWyKT9e/media/6a149e6b3c3aed7c63c227e1.png" alt="Custom cake" style="height:100%;object-position:center top">
-    </div>
-  </div>
-  <p style="text-align:center;margin-top:30px;font-size:13px;color:var(--text-light)" data-en="📸 Follow us on Instagram <strong style='color:var(--pink-deep)'>@dulce_flor_2024</strong> for our latest creations!" data-es="📸 Síguenos en Instagram <strong style='color:var(--pink-deep)'>@dulce_flor_2024</strong> para nuestras últimas creaciones!">📸 Follow us on Instagram <strong style="color:var(--pink-deep)">@dulce_flor_2024</strong> for our latest creations!</p>
-</section>
 
 <!-- REVIEWS -->
 <section id="reviews">
@@ -562,14 +662,15 @@ footer{background:linear-gradient(160deg,#1A0510 0%,#2D0A1A 100%);padding:64px 6
 
 <!-- ORDER FORM -->
 <section id="order">
-  <p class="section-eyebrow" data-en="Order Inquiry" data-es="Consulta de Pedido">Order Inquiry</p>
-  <h2 class="section-title" data-en="Let's Create Something<br><em>Beautiful Together</em>" data-es="Creemos Algo<br><em>Hermoso Juntos</em>">Let's Create Something<br><em>Beautiful Together</em></h2>
-  <p class="section-lead" data-en="This is not checkout. Send your request and Kary will call or text you at the earliest convenience to confirm availability, details, pricing, and deposit if needed." data-es="Esto no es un checkout. Envía tu solicitud y Kary te llamará o escribirá lo antes posible para confirmar disponibilidad, detalles, precio y depósito si es necesario.">This is not checkout. Send your request and Kary will call or text you at the earliest convenience to confirm availability, details, pricing, and deposit if needed.</p>
+  <p class="section-eyebrow" data-en="Request a Quote" data-es="Solicitar cotización">Request a Quote</p>
+  <h2 class="section-title" data-en="Tell us about your celebration" data-es="Cuéntanos sobre tu celebración">Tell us about your celebration</h2>
+  <p class="section-lead" data-en="Share your event date, number of servings and design inspiration. Kary will confirm availability and send your personalized quote. No payment is collected here." data-es="Comparte la fecha de tu evento, las porciones y tu inspiración. Kary confirmará disponibilidad y te enviará una cotización personalizada. Aquí no se realiza ningún pago.">Share your event date, number of servings and design inspiration. Kary will confirm availability and send your personalized quote. No payment is collected here.</p>
   <div class="process-card reveal">
     <div class="process-step"><span>1</span><h4 data-en="Send Request" data-es="Envía Solicitud">Send Request</h4><p data-en="Tell us what you need, your date, servings, and inspiration." data-es="Cuéntanos qué necesitas, fecha, porciones e inspiración.">Tell us what you need, your date, servings, and inspiration.</p></div>
     <div class="process-step"><span>2</span><h4 data-en="Kary Contacts You" data-es="Kary Te Contacta">Kary Contacts You</h4><p data-en="You will receive a call or text to confirm details and availability." data-es="Recibirás llamada o texto para confirmar detalles y disponibilidad.">You will receive a call or text to confirm details and availability.</p></div>
     <div class="process-step"><span>3</span><h4 data-en="Pickup or Delivery" data-es="Pickup o Delivery">Pickup or Delivery</h4><p data-en="Most orders are pickup. Delivery may be available for an extra charge by location." data-es="La mayoría de pedidos son pickup. Delivery puede estar disponible con costo adicional según ubicación.">Most orders are pickup. Delivery may be available for an extra charge by location.</p></div>
   </div>
+  <div class="order-options"><a class="btn-secondary" href="tel:5617275132" data-en="Call Kary" data-es="Llama a Kary">Call Kary</a><a class="btn-secondary" href="sms:5617275132" data-en="Text Kary" data-es="Escríbele a Kary">Text Kary</a></div>
   <div class="form-wrap" style="padding:40px;background:var(--pink-section);border-radius:16px;box-shadow:0 20px 60px rgba(232,56,110,0.08);">
     <iframe
       src="https://api.leadconnectorhq.com/widget/form/Cd6Nmy2dvThhcIIfFBTN"
@@ -653,6 +754,7 @@ footer{background:linear-gradient(160deg,#1A0510 0%,#2D0A1A 100%);padding:64px 6
 var lang='en';
 function setLang(l){
   lang=l;
+  document.documentElement.lang=l;
   document.getElementById('btn-en').classList.toggle('active',l==='en');
   document.getElementById('btn-es').classList.toggle('active',l==='es');
   document.querySelectorAll('[data-en]').forEach(function(el){
@@ -664,13 +766,15 @@ function setLang(l){
 // ── HAMBURGER MENU ──
 function toggleMenu(){
   var nl = document.getElementById('navLinks');
-  nl.classList.toggle('open');
+  const open=nl.classList.toggle('open');
+  document.getElementById('navHam').setAttribute('aria-expanded',String(open));
 }
 // Close menu when a nav link is clicked
 document.addEventListener('DOMContentLoaded', function(){
   document.querySelectorAll('#navLinks a').forEach(function(a){
     a.addEventListener('click', function(){
       document.getElementById('navLinks').classList.remove('open');
+      document.getElementById('navHam').setAttribute('aria-expanded','false');
     });
   });
 });
@@ -732,7 +836,7 @@ document.addEventListener('keydown',function(e){if(document.getElementById('ligh
 // ── SYLVIA ──
 var _open=false,_greeted=false,_lang='en';
 function detectLang(t){return /hola|gracias|buenos|buenas|cómo|como|qué|que|cuánto|cuanto|precio|pedido|orden|entrega|área|area|dónde|donde|servicio|pastel|torta|postre|dulce|necesito|quiero|ayuda|habla|español/i.test(t)?'es':'en';}
-var KB={quick:{en:["What do you make?","How do I order?","Service areas","Pricing info","Pickup or delivery?","About Kary"],es:["¿Qué hacen?","¿Cómo ordeno?","Áreas de servicio","Precios","¿Pickup o entrega?","Sobre Kary"]},greet:{en:"Hi! I'm Sylvia Flores 🌸, your Dulce Flor assistant. I can help in <strong>English or Spanish</strong> — just write in whichever you prefer! How can I help you today?",es:"¡Hola! Soy Sylvia Flores 🌸, tu asistente de Dulce Flor. Puedo ayudarte en <strong>español o inglés</strong> — ¡escribe en el idioma que prefieras! ¿Cómo puedo ayudarte hoy?"},r:{order:{en:"Ordering is easy! 🎂 Fill out our <strong>Order Inquiry</strong> form with your name, phone, event date, and what you have in mind. Kary will personally call or text you to finalize every detail!",es:"¡Ordenar es fácil! 🎂 Completa nuestro formulario de <strong>Consulta de Pedido</strong> con tu nombre, teléfono, fecha del evento y lo que tienes en mente. ¡Kary te contactará personalmente!"},services:{en:"We make all kinds of sweet magic! 🍰<br>• <strong>Custom Cakes</strong><br>• <strong>Cake Pops</strong><br>• <strong>Dessert Tables</strong><br>• <strong>Graduation Cakes</strong><br>• <strong>Birthday Cakes</strong><br>• <strong>Elegant Sweets</strong>",es:"¡Hacemos todo tipo de magia dulce! 🍰<br>• <strong>Pasteles Personalizados</strong><br>• <strong>Cake Pops</strong><br>• <strong>Mesas de Postres</strong><br>• <strong>Pasteles de Graduación</strong><br>• <strong>Pasteles de Cumpleaños</strong><br>• <strong>Dulces Elegantes</strong>"},price:{en:"Everything is custom, so pricing depends on design, size & servings. 💛 Submit an inquiry and Kary will give you a personal quote!",es:"Todo es personalizado — el precio depende del diseño, tamaño y porciones. 💛 ¡Envía una consulta y Kary te dará una cotización personal!"},area:{en:"We serve the SC Lowcountry! 🌿<br>• Bluffton<br>• Hilton Head Island<br>• Hardeeville<br>• Okatie<br>• Surrounding areas",es:"¡Servimos el Lowcountry de SC! 🌿<br>• Bluffton<br>• Hilton Head Island<br>• Hardeeville<br>• Okatie<br>• Áreas cercanas"},delivery:{en:"Most orders are <strong>local pickup</strong> 🛍. Delivery may be available for an extra fee. Kary will go over the details with you!",es:"La mayoría son para <strong>recoger localmente</strong> 🛍. La entrega puede estar disponible con costo adicional."},deposit:{en:"A deposit may be required after order confirmation. 💳 No payments collected here — everything handled directly with Kary.",es:"Puede requerirse un depósito al confirmar. 💳 No se recogen pagos aquí — todo se maneja con Kary."},kary:{en:"Chef Kary is the heart of Dulce Flor! 👩‍🍳 Crafting custom desserts in the SC Lowcountry since 2024 — every order made from scratch with love.",es:"¡Chef Kary es el corazón de Dulce Flor! 👩‍🍳 Desde 2024 crea postres personalizados en el Lowcountry de SC."},contact:{en:"Reach Kary at 📞 <strong>561-727-5132</strong> — call or text anytime! Or use the Order Inquiry form.",es:"Contacta a Kary al 📞 <strong>561-727-5132</strong> — ¡llama o escríbele cuando quieras!"},thanks:{en:"You're so welcome! 💕 Anything else I can help with?",es:"¡Con mucho gusto! 💕 ¿Algo más en lo que pueda ayudarte?"},fallback:{en:"Great question! For the most accurate answer, reach Kary at <strong>561-727-5132</strong> or use our Order Inquiry form. 🌸",es:"¡Buena pregunta! Contacta a Kary al <strong>561-727-5132</strong> o usa el formulario. 🌸"}}};
+var KB={quick:{en:["What do you make?","How do I order?","Service areas","Pricing info","Pickup or delivery?","About Kary"],es:["¿Qué hacen?","¿Cómo ordeno?","Áreas de servicio","Precios","¿Pickup o entrega?","Sobre Kary"]},greet:{en:"Hi! I'm Sylvia Flores 🌸, your Dulce Flor assistant. I can help in <strong>English or Spanish</strong> — just write in whichever you prefer! How can I help you today?",es:"¡Hola! Soy Sylvia Flores 🌸, tu asistente de Dulce Flor. Puedo ayudarte en <strong>español o inglés</strong> — ¡escribe en el idioma que prefieras! ¿Cómo puedo ayudarte hoy?"},r:{order:{en:"Ordering is easy! 🎂 Fill out our <strong>Request a Quote</strong> form with your name, phone, event date, and what you have in mind. Kary will personally call or text you to finalize every detail!",es:"¡Ordenar es fácil! 🎂 Completa nuestro formulario de <strong>Solicitar cotización</strong> con tu nombre, teléfono, fecha del evento y lo que tienes en mente. ¡Kary te contactará personalmente!"},services:{en:"We make all kinds of sweet magic! 🍰<br>• <strong>Custom Cakes</strong><br>• <strong>Cake Pops</strong><br>• <strong>Dessert Tables</strong><br>• <strong>Graduation Cakes</strong><br>• <strong>Birthday Cakes</strong><br>• <strong>Elegant Sweets</strong>",es:"¡Hacemos todo tipo de magia dulce! 🍰<br>• <strong>Pasteles Personalizados</strong><br>• <strong>Cake Pops</strong><br>• <strong>Mesas de Postres</strong><br>• <strong>Pasteles de Graduación</strong><br>• <strong>Pasteles de Cumpleaños</strong><br>• <strong>Dulces Elegantes</strong>"},price:{en:"Everything is custom, so pricing depends on design, size & servings. 💛 Submit an inquiry and Kary will give you a personal quote!",es:"Todo es personalizado — el precio depende del diseño, tamaño y porciones. 💛 ¡Envía una consulta y Kary te dará una cotización personal!"},area:{en:"We serve the SC Lowcountry! 🌿<br>• Bluffton<br>• Hilton Head Island<br>• Hardeeville<br>• Okatie<br>• Surrounding areas",es:"¡Servimos el Lowcountry de SC! 🌿<br>• Bluffton<br>• Hilton Head Island<br>• Hardeeville<br>• Okatie<br>• Áreas cercanas"},delivery:{en:"Most orders are <strong>local pickup</strong> 🛍. Delivery may be available for an extra fee. Kary will go over the details with you!",es:"La mayoría son para <strong>recoger localmente</strong> 🛍. La entrega puede estar disponible con costo adicional."},deposit:{en:"A deposit may be required after order confirmation. 💳 No payments collected here — everything handled directly with Kary.",es:"Puede requerirse un depósito al confirmar. 💳 No se recogen pagos aquí — todo se maneja con Kary."},kary:{en:"Chef Kary is the heart of Dulce Flor! 👩‍🍳 Crafting custom desserts in the SC Lowcountry since 2024 — every order made from scratch with love.",es:"¡Chef Kary es el corazón de Dulce Flor! 👩‍🍳 Desde 2024 crea postres personalizados en el Lowcountry de SC."},contact:{en:"Reach Kary at 📞 <strong>561-727-5132</strong> — call or text anytime! Or use the Request a Quote form.",es:"Contacta a Kary al 📞 <strong>561-727-5132</strong> — ¡llama o escríbele cuando quieras!"},thanks:{en:"You're so welcome! 💕 Anything else I can help with?",es:"¡Con mucho gusto! 💕 ¿Algo más en lo que pueda ayudarte?"},fallback:{en:"Great question! For the most accurate answer, reach Kary at <strong>561-727-5132</strong> or use our Request a Quote form. 🌸",es:"¡Buena pregunta! Contacta a Kary al <strong>561-727-5132</strong> o usa el formulario. 🌸"}}};
 function sylviaToggle(){_open=!_open;var c=document.getElementById('sylvia-chat');c.style.display=_open?'flex':'none';if(_open&&!_greeted){_greeted=true;setTimeout(function(){addMsg('bot',KB.greet[_lang]);setTimeout(function(){showQR(KB.quick[_lang]);},500);},300);}if(_open)setTimeout(function(){document.getElementById('sylvia-input').focus();},300);}
 function addMsg(type,text){var el=document.getElementById('sylvia-messages');var d=document.createElement('div');d.className='msg '+type;d.innerHTML=text;el.appendChild(d);el.scrollTop=el.scrollHeight;if(type==='user')showQR([]);}
 function showQR(opts){var qr=document.getElementById('quick-replies');qr.innerHTML='';opts.forEach(function(o){var b=document.createElement('button');b.className='qr-btn';b.textContent=o;b.onclick=function(){respond(o);};qr.appendChild(b);});}
